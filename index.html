@@ -1,1017 +1,9 @@
-<?php
-// =========================================================================
-// 1. DATA PROFIL, PENGALAMAN, SERTIFIKAT, PENDIDIKAN & KEMAMPUAN
-// =========================================================================
-$profile = [
-    'name' => 'Selviana Aprilia',
-    'title' => 'Sarjana Farmasi (S.Farm) — Universitas Esa Unggul',
-    'subtitle' => 'Pelayanan Kefarmasian Rumah Sakit',
-    'badge' => 'PELAYANAN KEFARMASIAN & FARMASI KLINIS',
-    'status' => 'Siap Berkarier di Farmasi RS',
-    'photo' => 'assets/profile-selvi.jpeg',
-    'phone' => '0817-5240-424',
-    'whatsapp' => '628175240424',
-    'email' => 'selvianaaprilia04@gmail.com',
-    'city' => 'Jatiasih, Kota Bekasi',
-    'address' => 'Jl. Yudhistira Raya, Kelurahan Jatiasih, Kecamatan Jatiasih, Kota Bekasi, Jawa Barat 17423',
-    'hero_summary' => 'Berdedikasi tinggi dalam menjamin keamanan, ketepatan dosis, dan mutu sediaan farmasi di rumah sakit. Berpengalaman dalam penyiapan obat, penataan penyimpanan berbasis standar mutu, serta proses peracikan dan formulasi sediaan yang teliti dan bertanggung jawab.',
-    'about_text' => 'Saya merupakan lulusan <strong class="font-semibold text-slate-900">S1 Farmasi Universitas Esa Unggul</strong> yang memiliki minat untuk berkarier di bidang pelayanan kefarmasian, khususnya di rumah sakit. Memiliki pengalaman dalam penyiapan dan pengelolaan obat, penataan penyimpanan obat, serta proses peracikan dan formulasi berbagai sediaan farmasi. Dengan latar belakang pendidikan dan pengalaman tersebut, saya memiliki pemahaman mengenai sediaan farmasi, penggunaan obat, serta prinsip keamanan dan ketepatan dalam pelayanan kefarmasian. Berkomitmen untuk menjalankan tugas secara profesional, teliti, dan bertanggung jawab, serta terus mengembangkan pengetahuan dan keterampilan guna memberikan kontribusi positif bagi rumah sakit.'
-];
-
-$experiences = [
-    [
-        'id' => 1,
-        'category' => 'pelayanan',
-        'badge' => 'Pelayanan RS • PKL RSUD Cengkareng',
-        'institution' => 'PKL RSUD Cengkareng — Instalasi Farmasi',
-        'title' => 'Pelayanan & Dispensing Obat RSUD Cengkareng',
-        'shortDesc' => 'Membantu menyiapkan dan mengambil obat sesuai kebutuhan pelayanan resep rumah sakit berdasarkan instruksi tenaga kefarmasian.',
-        'tags' => ['Dispensing Obat', 'Pelayanan Resep', 'Ketepatan Dosis', 'SOP Rumah Sakit'],
-        'tasks' => [
-            'Membantu menyiapkan dan mengambil sediaan obat sesuai resep dokter dan kebutuhan pelayanan pasien rumah sakit.',
-            'Melakukan pengecekan ulang kesesuaian nama obat, kekuatan sediaan, dan jumlah sebelum penyerahan.',
-            'Melaksanakan kegiatan pelayanan kefarmasian sesuai arahan apoteker dan tenaga teknis kefarmasian.'
-        ],
-        'images' => [
-            'assets/pkl/1.jpeg',
-            'assets/pkl/2.jpeg',
-            'assets/pkl/3.jpeg',
-        ],
-        'svg_configs' => [
-            ['label' => '1/3 • PELAYANAN & DISPENSING OBAT', 'c1' => '#065f46', 'c2' => '#0d9488', 'type' => 'capsules'],
-            ['label' => '2/3 • VERIFIKASI RESEP & ETIKET', 'c1' => '#047857', 'c2' => '#06b6d4', 'type' => 'seminar'],
-            ['label' => '3/3 • DEPO FARMASI RAWAT JALAN', 'c1' => '#0f766e', 'c2' => '#10b981', 'type' => 'storage']
-        ]
-    ],
-    [
-        'id' => 2,
-        'category' => 'praktikum',
-        'badge' => 'Praktikum Formulasi • Kosmetika',
-        'institution' => 'Laboratorium Teknologi Sediaan Farmasi — Universitas Esa Unggul',
-        'title' => 'Praktikum Pembuatan Sediaan Parfum',
-        'shortDesc' => 'Melaksanakan formulasi sediaan parfum meliputi pencampuran bibit parfum dengan pelarut etanol, proses maserasi, penyaringan, hingga evaluasi mutu fisik.',
-        'tags' => ['Sediaan Parfum', 'Maserasi', 'Evaluasi Organoleptik', 'Stabilitas Fisik'],
-        'tasks' => [
-            'Menyiapkan alat dan bahan yang diperlukan sesuai formula.',
-            'Menimbang dan mengukur bahan sesuai konsentrasi yang telah ditentukan.',
-            'Mencampurkan bibit parfum dengan etanol sebagai pelarut.',
-            'Mengaduk campuran hingga homogen.',
-            'Mendiamkan sediaan dalam wadah tertutup melalui proses maserasi.',
-            'Menyaring sediaan untuk memisahkan partikel atau endapan.',
-            'Memasukkan sediaan parfum ke dalam botol dan melakukan pengemasan.',
-            'Melakukan evaluasi sediaan meliputi organoleptik, homogenitas, kejernihan, dan stabilitas fisik.'
-        ],
-        'images' => [
-            'assets/parfurm/1.jpeg',
-            'assets/parfurm/2.jpeg',
-            'assets/parfurm/3.jpeg',
-        ],
-        'svg_configs' => [
-            ['label' => '1/2 • FORMULASI & MASERASI PARFUM', 'c1' => '#0e7490', 'c2' => '#14b8a6', 'type' => 'compounding'],
-            ['label' => '2/2 • EVALUASI KEJERNIHAN & STABILITAS', 'c1' => '#065f46', 'c2' => '#06b6d4', 'type' => 'seminar']
-        ]
-    ],
-    [
-        'id' => 3,
-        'category' => 'praktikum',
-        'badge' => 'Praktikum Formulasi • Semisolid',
-        'institution' => 'Laboratorium Teknologi Sediaan Farmasi — Universitas Esa Unggul',
-        'title' => 'Praktikum Formulasi Sediaan Salep',
-        'shortDesc' => 'Melaksanakan pembuatan sediaan salep mulai dari penghalusan bahan aktif, penyiapan basis salep, homogenisasi, hingga uji daya sebar dan daya lekat.',
-        'tags' => ['Sediaan Salep', 'Basis Salep', 'Daya Sebar & Lekat', 'Semisolid'],
-        'tasks' => [
-            'Menyiapkan alat dan bahan sesuai formula yang telah ditentukan.',
-            'Menimbang seluruh bahan menggunakan timbangan sesuai jumlah yang dibutuhkan.',
-            'Menghaluskan bahan aktif hingga diperoleh serbuk dengan ukuran partikel yang sesuai.',
-            'Menyiapkan basis salep sesuai karakteristik bahan yang digunakan.',
-            'Mencampurkan bahan aktif dengan basis salep secara bertahap.',
-            'Mengaduk dan menghomogenkan campuran hingga terbentuk massa salep yang merata.',
-            'Memasukkan sediaan ke dalam pot salep yang telah disiapkan.',
-            'Melakukan evaluasi sediaan meliputi organoleptik, homogenitas, daya sebar, daya lekat, dan pH apabila diperlukan.'
-        ],
-        'images' => [
-            'assets/salep/1.jpeg',
-            'assets/salep/2.jpeg',
-            'assets/salep/3.jpeg',
-        ],
-        'svg_configs' => [
-            ['label' => '1/2 • PERACIKAN & HOMOGENISASI SALEP', 'c1' => '#047857', 'c2' => '#0d9488', 'type' => 'compounding'],
-            ['label' => '2/2 • UJI DAYA SEBAR & DAYA LEKAT', 'c1' => '#0f766e', 'c2' => '#10b981', 'type' => 'capsules']
-        ]
-    ],
-    [
-        'id' => 4,
-        'category' => 'praktikum',
-        'badge' => 'Praktikum Formulasi • Semisolid',
-        'institution' => 'Laboratorium Teknologi Sediaan Farmasi — Universitas Esa Unggul',
-        'title' => 'Praktikum Formulasi Sediaan Pasta',
-        'shortDesc' => 'Melaksanakan formulasi sediaan pasta berkadar serbuk padat tinggi meliputi pengayakan serbuk, pencampuran basis pasta, serta evaluasi konsistensi dan daya sebar.',
-        'tags' => ['Sediaan Pasta', 'Pengayakan Serbuk', 'Uji Konsistensi', 'Homogenitas'],
-        'tasks' => [
-            'Menyiapkan alat dan bahan sesuai formula yang telah ditentukan.',
-            'Menimbang masing-masing bahan sesuai perhitungan formula.',
-            'Menghaluskan bahan padat hingga menjadi serbuk halus.',
-            'Mengayak serbuk apabila diperlukan untuk memperoleh ukuran partikel yang lebih seragam.',
-            'Mencampurkan bahan padat secara bertahap hingga merata.',
-            'Menambahkan basis pasta sedikit demi sedikit sambil diaduk hingga terbentuk massa pasta yang homogen.',
-            'Mengaduk kembali hingga diperoleh konsistensi pasta yang sesuai.',
-            'Memasukkan sediaan ke dalam wadah yang bersih dan tertutup.',
-            'Melakukan evaluasi sediaan meliputi organoleptik, homogenitas, konsistensi, daya sebar, dan pH apabila diperlukan.'
-        ],
-        'images' => [
-            'assets/pasta/1.jpeg',
-            'assets/pasta/2.jpeg',
-            'assets/pasta/3.jpeg',
-        ],
-        'svg_configs' => [
-            ['label' => '1/2 • FORMULASI & PENGAYAKAN SERBUK PASTA', 'c1' => '#115e59', 'c2' => '#06b6d4', 'type' => 'compounding'],
-            ['label' => '2/2 • EVALUASI KONSISTENSI & DAYA SEBAR', 'c1' => '#064e3b', 'c2' => '#14b8a6', 'type' => 'storage']
-        ]
-    ],
-    [
-        'id' => 5,
-        'category' => 'praktikum',
-        'badge' => 'Praktikum Formulasi • Kosmetika Gel',
-        'institution' => 'Laboratorium Teknologi Sediaan Farmasi — Universitas Esa Unggul',
-        'title' => 'Praktikum Formulasi Sediaan Gel Sabun Wajah',
-        'shortDesc' => 'Mengembangkan gelling agent, mencampurkan surfaktan dan humektan secara bertahap, menyesuaikan pH, serta mengevaluasi viskositas dan tinggi busa.',
-        'tags' => ['Gel Sabun Wajah', 'Gelling Agent', 'Uji Viskositas', 'Tinggi Busa'],
-        'tasks' => [
-            'Menyiapkan alat dan bahan sesuai formula yang telah ditentukan.',
-            'Menimbang seluruh bahan sesuai dengan konsentrasi dalam formula.',
-            'Mengembangkan bahan pembentuk gel (gelling agent) menggunakan pelarut sesuai prosedur hingga terbentuk basis gel.',
-            'Melarutkan bahan-bahan yang mudah larut secara terpisah sesuai karakteristik masing-masing.',
-            'Menambahkan surfaktan sebagai bahan pembersih ke dalam campuran secara bertahap sambil diaduk perlahan.',
-            'Mencampurkan bahan tambahan lainnya sesuai formula, seperti humektan, pengawet, dan pewangi.',
-            'Menambahkan basis gel ke dalam campuran, kemudian mengaduk hingga homogen.',
-            'Melakukan penyesuaian pH sesuai rentang yang ditetapkan dalam formula.',
-            'Mendiamkan sediaan hingga gelembung udara berkurang dan konsistensi gel terbentuk.',
-            'Memasukkan sediaan ke dalam wadah yang bersih dan tertutup.',
-            'Melakukan evaluasi sediaan meliputi organoleptik, homogenitas, pH, viskositas, daya sebar, dan tinggi busa.'
-        ],
-        'images' => [
-            'assets/gel/1.jpeg',
-            'assets/gel/2.jpeg',
-            'assets/gel/3.jpeg',
-        ],
-        'svg_configs' => [
-            ['label' => '1/2 • PENGEMBANGAN BASIS GEL & SURFAKTAN', 'c1' => '#0891b2', 'c2' => '#10b981', 'type' => 'compounding'],
-            ['label' => '2/2 • PENYESUAIAN PH & UJI TINGGI BUSA', 'c1' => '#0f766e', 'c2' => '#06b6d4', 'type' => 'workshop']
-        ]
-    ],
-    [
-        'id' => 6,
-        'category' => 'praktikum',
-        'badge' => 'Praktikum Formulasi • Emulsi Semisolid',
-        'institution' => 'Laboratorium Teknologi Sediaan Farmasi — Universitas Esa Unggul',
-        'title' => 'Praktikum Formulasi Sediaan Krim',
-        'shortDesc' => 'Melakukan pemisahan dan peleburan fase minyak serta fase air, emulsifikasi bertahap, hingga pengujian tipe emulsi, pH, viskositas, dan daya sebar.',
-        'tags' => ['Sediaan Krim', 'Fase Minyak & Air', 'Tipe Emulsi', 'Evaluasi Mutu'],
-        'tasks' => [
-            'Menyiapkan alat dan bahan sesuai formula yang telah ditentukan.',
-            'Menimbang masing-masing bahan sesuai perhitungan formula.',
-            'Memisahkan bahan menjadi fase minyak dan fase air berdasarkan kelarutannya.',
-            'Memanaskan fase minyak dan fase air secara terpisah hingga bahan-bahan yang perlu dilebur larut.',
-            'Mencampurkan fase minyak ke dalam fase air secara bertahap sambil diaduk hingga terbentuk emulsi.',
-            'Melanjutkan pengadukan hingga terbentuk sediaan krim yang homogen.',
-            'Menambahkan bahan yang tidak tahan panas setelah suhu campuran menurun, sesuai karakteristik bahan.',
-            'Melakukan pengadukan hingga diperoleh konsistensi krim yang sesuai.',
-            'Memasukkan sediaan ke dalam wadah yang bersih dan tertutup.',
-            'Melakukan evaluasi sediaan meliputi organoleptik, homogenitas, pH, viskositas, daya sebar, dan tipe emulsi.'
-        ],
-        'images' => [
-            'assets/krim/1.jpeg',
-            'assets/krim/2.jpeg',
-            'assets/krim/3.jpeg',
-        ],
-        'svg_configs' => [
-            ['label' => '1/2 • PELEBURAN FASE MINYAK & FASE AIR', 'c1' => '#065f46', 'c2' => '#0891b2', 'type' => 'compounding'],
-            ['label' => '2/2 • HOMOGENISASI & UJI TIPE EMULSI KRIM', 'c1' => '#047857', 'c2' => '#14b8a6', 'type' => 'capsules']
-        ]
-    ],
-    [
-        'id' => 7,
-        'category' => 'praktikum',
-        'badge' => 'Praktikum Formulasi • Sediaan Cair',
-        'institution' => 'Laboratorium Teknologi Sediaan Farmasi — Universitas Esa Unggul',
-        'title' => 'Praktikum Formulasi Sediaan Suspensi',
-        'shortDesc' => 'Membuat sediaan suspensi melalui pembasahan serbuk bahan aktif, pengembangan suspending agent, serta pengujian volume sedimentasi dan redispersi.',
-        'tags' => ['Sediaan Suspensi', 'Suspending Agent', 'Volume Sedimentasi', 'Redispersi'],
-        'tasks' => [
-            'Menyiapkan alat dan bahan sesuai formula yang telah ditentukan.',
-            'Menimbang masing-masing bahan sesuai perhitungan formula.',
-            'Menghaluskan bahan aktif hingga diperoleh serbuk dengan ukuran partikel yang sesuai.',
-            'Membasahi serbuk bahan aktif menggunakan zat pembasah atau sebagian bahan pembawa hingga terbentuk massa yang homogen.',
-            'Mengembangkan bahan pensuspensi sesuai prosedur penggunaan.',
-            'Mencampurkan bahan aktif dengan basis suspensi secara bertahap sambil diaduk hingga merata.',
-            'Menambahkan bahan tambahan lainnya, seperti pemanis, pengawet, dan perasa sesuai formula.',
-            'Menambahkan sisa bahan pembawa hingga mencapai volume yang ditentukan.',
-            'Mengaduk kembali hingga diperoleh suspensi yang merata.',
-            'Memasukkan sediaan ke dalam wadah yang bersih dan tertutup.',
-            'Melakukan evaluasi sediaan meliputi organoleptik, homogenitas, pH, viskositas, volume sedimentasi, dan kemudahan redispersi.'
-        ],
-        'images' => [
-            'assets/suspensi/1.jpeg',
-            'assets/suspensi/2.jpeg',
-            'assets/suspensi/3.jpeg',
-        ],
-        'svg_configs' => [
-            ['label' => '1/2 • PEMBASAHAN SERBUK & SUSPENDING AGENT', 'c1' => '#0f766e', 'c2' => '#0d9488', 'type' => 'compounding'],
-            ['label' => '2/2 • UJI VOLUME SEDIMENTASI & REDISPERSI', 'c1' => '#115e59', 'c2' => '#10b981', 'type' => 'storage']
-        ]
-    ],
-    [
-        'id' => 8,
-        'category' => 'praktikum',
-        'badge' => 'Praktikum Formulasi • Sediaan Cair',
-        'institution' => 'Laboratorium Teknologi Sediaan Farmasi — Universitas Esa Unggul',
-        'title' => 'Praktikum Formulasi Sediaan Emulsi',
-        'shortDesc' => 'Melaksanakan formulasi sistem dispersi cair-cair menggunakan emulgator, homogenisasi dua fase, serta evaluasi tipe emulsi, viskositas, dan stabilitas fisik.',
-        'tags' => ['Sediaan Emulsi', 'Emulgator', 'Homogenisasi', 'Stabilitas Fisik'],
-        'tasks' => [
-            'Menyiapkan alat dan bahan sesuai formula yang telah ditentukan.',
-            'Menimbang masing-masing bahan sesuai perhitungan formula.',
-            'Memisahkan bahan ke dalam fase minyak dan fase air berdasarkan sifat kelarutannya.',
-            'Melarutkan bahan yang larut dalam minyak pada fase minyak dan bahan yang larut dalam air pada fase air.',
-            'Memanaskan kedua fase secara terpisah apabila diperlukan, hingga bahan yang perlu dilebur larut sempurna.',
-            'Mencampurkan kedua fase secara bertahap dengan penambahan fase sesuai metode dan jenis emulsi yang dibuat.',
-            'Menambahkan emulgator sesuai formula sambil diaduk hingga terbentuk emulsi.',
-            'Melanjutkan pengadukan atau homogenisasi hingga diperoleh emulsi yang merata.',
-            'Menambahkan bahan tambahan yang tidak tahan panas setelah suhu sediaan menurun.',
-            'Memasukkan sediaan ke dalam wadah yang bersih dan tertutup.',
-            'Melakukan evaluasi sediaan meliputi organoleptik, homogenitas, tipe emulsi, pH, viskositas, dan stabilitas fisik.'
-        ],
-        'images' => [
-            'assets/emulsi/1.jpeg',
-            'assets/emulsi/2.jpeg',
-            'assets/emulsi/3.jpeg',
-        ],
-        'svg_configs' => [
-            ['label' => '1/2 • EMULSIFIKASI FASE MINYAK & AIR', 'c1' => '#0e7490', 'c2' => '#06b6d4', 'type' => 'compounding'],
-            ['label' => '2/2 • EVALUASI TIPE EMULSI & VISKOSITAS', 'c1' => '#064e3b', 'c2' => '#0d9488', 'type' => 'seminar']
-        ]
-    ],
-    [
-        'id' => 9,
-        'category' => 'praktikum',
-        'badge' => 'Praktikum Formulasi • Sediaan Steril',
-        'institution' => 'Laboratorium Teknologi Sediaan Steril — Universitas Esa Unggul',
-        'title' => 'Praktikum Formulasi Sediaan Larutan Irigasi',
-        'shortDesc' => 'Melaksanakan formulasi sediaan steril larutan irigasi volume besar mulai dari pelarutan, penyaringan, pengisian aseptik, sterilisasi akhir, hingga evaluasi mutu.',
-        'tags' => ['Larutan Irigasi', 'Sediaan Steril', 'Teknik Aseptik', 'Sterilisasi Akhir'],
-        'tasks' => [
-            'Menyiapkan alat, bahan, dan wadah yang diperlukan sesuai formula.',
-            'Melakukan perhitungan dan penimbangan bahan sesuai konsentrasi yang telah ditentukan.',
-            'Melarutkan bahan aktif ke dalam sebagian pelarut yang sesuai sambil diaduk hingga larut.',
-            'Melarutkan bahan tambahan secara terpisah apabila diperlukan.',
-            'Mencampurkan seluruh larutan secara bertahap hingga homogen.',
-            'Menambahkan pelarut hingga mencapai volume yang ditentukan.',
-            'Melakukan pemeriksaan awal terhadap kejernihan, warna, dan pH larutan.',
-            'Melakukan penyaringan menggunakan metode dan media yang sesuai dengan persyaratan sediaan.',
-            'Melakukan pengisian ke dalam wadah yang sesuai melalui prosedur aseptik.',
-            'Melakukan sterilisasi menggunakan metode yang telah divalidasi dan sesuai dengan stabilitas bahan, apabila formulanya memerlukan sterilisasi akhir.',
-            'Melakukan evaluasi mutu sediaan sesuai persyaratan sediaan steril.'
-        ],
-        'images' => [
-            'assets/larutan/1.jpeg',
-            'assets/larutan/2.jpeg',
-            'assets/larutan/3.jpeg',
-        ],
-        'svg_configs' => [
-            ['label' => '1/2 • FORMULASI & PENYARINGAN LARUTAN IRIGASI', 'c1' => '#065f46', 'c2' => '#06b6d4', 'type' => 'compounding'],
-            ['label' => '2/2 • STERILISASI AKHIR & EVALUASI SEDIAAN STERIL', 'c1' => '#0e7490', 'c2' => '#10b981', 'type' => 'capsules']
-        ]
-    ],
-    [
-        'id' => 10,
-        'category' => 'praktikum',
-        'badge' => 'Praktikum Formulasi • Parenteral Steril',
-        'institution' => 'Laboratorium Teknologi Sediaan Steril — Universitas Esa Unggul',
-        'title' => 'Praktikum Formulasi Sediaan Injeksi Ampul',
-        'shortDesc' => 'Membuat sediaan parenteral dosis tunggal dalam ampul meliputi pelarutan, penyaringan, pengisian, penyegelan ampul, sterilisasi, dan uji kebocoran serta sterilitas.',
-        'tags' => ['Injeksi Ampul', 'Sediaan Parenteral', 'Uji Kebocoran', 'Uji Sterilitas'],
-        'tasks' => [
-            'Menyiapkan alat, bahan, dan wadah ampul sesuai formula.',
-            'Melakukan perhitungan dan penimbangan bahan sesuai konsentrasi yang ditentukan.',
-            'Melarutkan bahan aktif menggunakan pelarut yang sesuai hingga larut sempurna.',
-            'Menambahkan bahan tambahan sesuai formula, seperti pengatur pH atau bahan penunjang lainnya.',
-            'Menambahkan pelarut hingga mencapai volume yang ditentukan.',
-            'Mengaduk larutan hingga homogen dan memeriksa kejernihan serta pH.',
-            'Melakukan penyaringan menggunakan media penyaring yang sesuai.',
-            'Mengisi larutan ke dalam ampul dengan volume yang telah ditentukan.',
-            'Melakukan penutupan ampul menggunakan metode yang sesuai.',
-            'Melakukan sterilisasi sesuai metode yang telah divalidasi dan karakteristik formula.',
-            'Melakukan evaluasi mutu sediaan, meliputi kejernihan, pH, volume terpindahkan, kebocoran, dan sterilitas.'
-        ],
-        'images' => [
-            'assets/injeksi/1.jpeg',
-            'assets/injeksi/2.jpeg',
-            'assets/injeksi/3.jpeg',
-        ],
-        'svg_configs' => [
-            ['label' => '1/2 • PENGISIAN & PENYEGELAN INJEKSI AMPUL', 'c1' => '#047857', 'c2' => '#0891b2', 'type' => 'capsules'],
-            ['label' => '2/2 • UJI KEJERNIHAN, KEBOCORAN & STERILITAS', 'c1' => '#064e3b', 'c2' => '#14b8a6', 'type' => 'compounding']
-        ]
-    ],
-    [
-        'id' => 11,
-        'category' => 'praktikum',
-        'badge' => 'Praktikum Formulasi • Sediaan Nasal',
-        'institution' => 'Laboratorium Teknologi Sediaan Farmasi — Universitas Esa Unggul',
-        'title' => 'Praktikum Formulasi Sediaan Tetes Hidung',
-        'shortDesc' => 'Melakukan formulasi larutan tetes hidung dengan penyesuaian pH dan tonisitas (isotonis), penyaringan, pengisian higienis, serta evaluasi mutu sediaan.',
-        'tags' => ['Tetes Hidung', 'Penyesuaian Tonisitas', 'Pengatur pH', 'Volume Terpindahkan'],
-        'tasks' => [
-            'Menyiapkan alat dan bahan sesuai formula yang telah ditentukan.',
-            'Melakukan perhitungan dan penimbangan bahan sesuai konsentrasi formula.',
-            'Melarutkan bahan aktif menggunakan sebagian pelarut yang sesuai hingga larut sempurna.',
-            'Melarutkan bahan tambahan secara terpisah, seperti pengatur pH, pengisotonis, dan pengawet apabila digunakan.',
-            'Mencampurkan seluruh bahan secara bertahap sambil diaduk hingga homogen.',
-            'Menambahkan pelarut hingga mencapai volume yang ditentukan.',
-            'Melakukan penyesuaian pH dan tonisitas sesuai persyaratan sediaan tetes hidung.',
-            'Melakukan penyaringan menggunakan media yang sesuai.',
-            'Mengisi larutan ke dalam botol tetes hidung yang sesuai melalui prosedur yang memenuhi persyaratan kebersihan dan sterilitas.',
-            'Menutup wadah dan memberikan etiket sesuai ketentuan.',
-            'Melakukan evaluasi sediaan meliputi organoleptik, kejernihan, pH, volume terpindahkan, dan sterilitas sesuai persyaratan produk.'
-        ],
-        'images' => [
-            'assets/tetes_hidung/1.jpeg',
-            'assets/tetes_hidung/2.jpeg',
-            'assets/tetes_hidung/3.jpeg',
-        ],
-        'svg_configs' => [
-            ['label' => '1/2 • FORMULASI & PENYESUAIAN ISOTONIS NASAL', 'c1' => '#0f766e', 'c2' => '#06b6d4', 'type' => 'compounding'],
-            ['label' => '2/2 • EVALUASI PH, KEJERNIHAN & STERILITAS', 'c1' => '#115e59', 'c2' => '#10b981', 'type' => 'seminar']
-        ]
-    ],
-    [
-        'id' => 12,
-        'category' => 'praktikum',
-        'badge' => 'Praktikum Formulasi • Sediaan Otic',
-        'institution' => 'Laboratorium Teknologi Sediaan Farmasi — Universitas Esa Unggul',
-        'title' => 'Praktikum Formulasi Sediaan Salep Telinga',
-        'shortDesc' => 'Membuat sediaan semisolid untuk penggunaan telinga melalui peleburan basis, pencampuran bahan aktif bertahap, serta pengujian daya sebar dan stabilitas fisik.',
-        'tags' => ['Salep Telinga', 'Peleburan Basis', 'Homogenitas', 'Stabilitas Fisik'],
-        'tasks' => [
-            'Menyiapkan alat dan bahan sesuai formula yang telah ditentukan.',
-            'Menimbang masing-masing bahan sesuai perhitungan formula.',
-            'Menghaluskan bahan aktif apabila berbentuk serbuk hingga diperoleh ukuran partikel yang sesuai.',
-            'Menyiapkan basis salep sesuai karakteristik bahan yang digunakan.',
-            'Melebur basis salep apabila diperlukan dengan pemanasan yang sesuai.',
-            'Mencampurkan bahan aktif ke dalam basis secara bertahap menggunakan metode pencampuran yang sesuai.',
-            'Mengaduk campuran hingga terbentuk sediaan salep yang homogen.',
-            'Membiarkan sediaan mencapai konsistensi yang sesuai.',
-            'Memasukkan salep ke dalam wadah yang bersih dan tertutup.',
-            'Melakukan evaluasi sediaan meliputi organoleptik, homogenitas, konsistensi, daya sebar, dan stabilitas fisik.'
-        ],
-        'images' => [
-            'assets/salep_telinga/1.jpeg',
-            'assets/salep_telinga/2.jpeg',
-            'assets/salep_telinga/3.jpeg',
-        ],
-        'svg_configs' => [
-            ['label' => '1/2 • PELEBURAN BASIS & PERACIKAN SALEP TELINGA', 'c1' => '#047857', 'c2' => '#14b8a6', 'type' => 'compounding'],
-            ['label' => '2/2 • UJI KONSISTENSI, DAYA SEBAR & STABILITAS', 'c1' => '#065f46', 'c2' => '#0d9488', 'type' => 'storage']
-        ]
-    ],
-    [
-        'id' => 13,
-        'category' => 'praktikum',
-        'badge' => 'Praktikum Formulasi • Oftalmik Steril',
-        'institution' => 'Laboratorium Teknologi Sediaan Steril — Universitas Esa Unggul',
-        'title' => 'Praktikum Formulasi Sediaan Salep Mata Steril',
-        'shortDesc' => 'Melaksanakan peracikan aseptik salep mata steril menggunakan basis oftalmik, dispersi serbuk halus merata, serta evaluasi ukuran partikel dan sterilitas.',
-        'tags' => ['Salep Mata Steril', 'Sediaan Oftalmik', 'Teknik Aseptik', 'Ukuran Partikel'],
-        'tasks' => [
-            'Menyiapkan alat, bahan, dan wadah salep mata sesuai formula.',
-            'Melakukan perhitungan dan penimbangan bahan sesuai konsentrasi yang telah ditentukan.',
-            'Menyiapkan basis salep mata yang sesuai dan memenuhi persyaratan untuk penggunaan oftalmik.',
-            'Menghaluskan bahan aktif apabila berbentuk serbuk hingga diperoleh ukuran partikel yang sesuai.',
-            'Mencampurkan bahan aktif dengan sebagian basis salep secara bertahap hingga terdispersi merata.',
-            'Menambahkan sisa basis salep sambil diaduk hingga terbentuk massa salep yang homogen.',
-            'Melakukan proses pembuatan dengan memperhatikan persyaratan sterilitas dan teknik aseptik.',
-            'Mengisi sediaan ke dalam wadah salep mata steril.',
-            'Menutup wadah dan memberikan etiket sesuai ketentuan.',
-            'Melakukan evaluasi sediaan meliputi organoleptik, homogenitas, keseragaman kandungan, ukuran partikel, dan sterilitas sesuai persyaratan sediaan mata.'
-        ],
-        'images' => [
-            'assets/salep_mata/1.jpeg'
-        ],
-        'svg_configs' => [
-            ['label' => '1/2 • PERACIKAN ASEPTIK SALEP MATA STERIL', 'c1' => '#0e7490', 'c2' => '#0d9488', 'type' => 'compounding'],
-            ['label' => '2/2 • EVALUASI UKURAN PARTIKEL & STERILITAS', 'c1' => '#064e3b', 'c2' => '#06b6d4', 'type' => 'capsules']
-        ]
-    ],
-    [
-        'id' => 14,
-        'category' => 'praktikum',
-        'badge' => 'Praktikum Formulasi • Oftalmik Steril',
-        'institution' => 'Laboratorium Teknologi Sediaan Steril — Universitas Esa Unggul',
-        'title' => 'Praktikum Formulasi Sediaan Tetes Mata Steril',
-        'shortDesc' => 'Membuat larutan tetes mata steril dengan penyesuaian pH dan tonisitas, sterilisasi tervalidasi, pengisian aseptik ke botol tetes, serta uji kejernihan dan sterilitas.',
-        'tags' => ['Tetes Mata Steril', 'Isotonis Oftalmik', 'Pengisian Aseptik', 'Uji Sterilitas'],
-        'tasks' => [
-            'Menyiapkan alat, bahan, dan wadah tetes mata sesuai formula.',
-            'Melakukan perhitungan dan penimbangan bahan sesuai konsentrasi yang ditentukan.',
-            'Melarutkan bahan aktif menggunakan pelarut yang sesuai hingga larut sempurna.',
-            'Melarutkan bahan tambahan, seperti pengatur pH dan pengisotonis, sesuai formula.',
-            'Mencampurkan seluruh bahan secara bertahap sambil diaduk hingga homogen.',
-            'Menambahkan pelarut hingga mencapai volume yang ditentukan.',
-            'Melakukan penyesuaian pH dan tonisitas sesuai persyaratan sediaan mata.',
-            'Melakukan proses sterilisasi sesuai metode yang digunakan dan karakteristik formula.',
-            'Mengisi sediaan ke dalam wadah tetes mata secara aseptik.',
-            'Menutup wadah dan memberikan etiket sesuai ketentuan.',
-            'Melakukan evaluasi sediaan meliputi organoleptik, kejernihan, pH, volume, dan sterilitas.'
-        ],
-        'images' => [
-            'assets/tetes_mata/1.jpeg'
-        ],
-        'svg_configs' => [
-            ['label' => '1/2 • FORMULASI & ISOTONIS TETES MATA STERIL', 'c1' => '#0f766e', 'c2' => '#0891b2', 'type' => 'capsules'],
-            ['label' => '2/2 • PENGISIAN ASEPTIK & UJI KEJERNIHAN', 'c1' => '#047857', 'c2' => '#10b981', 'type' => 'seminar']
-        ]
-    ],
-    [
-        'id' => 15,
-        'category' => 'praktikum',
-        'badge' => 'Praktikum Farmakologi • Eksperimental',
-        'institution' => 'Laboratorium Farmakologi & Toksikologi — Universitas Esa Unggul',
-        'title' => 'Praktikum Pembedahan dan Pengamatan Organ Mencit',
-        'shortDesc' => 'Melaksanakan prosedur bedah hewan uji sesuai protokol etik penelitian untuk mengamati karakteristik makroskopis organ dalam (hati, lambung, usus, ginjal, limpa).',
-        'tags' => ['Farmakologi Eksperimental', 'Protokol Etik Hewan', 'Pengamatan Makroskopis', 'Anatomi Organ'],
-        'tasks' => [
-            'Menyiapkan alat bedah, perlengkapan laboratorium, dan mencit sesuai prosedur praktikum.',
-            'Melakukan penanganan dan anestesi atau eutanasia mencit sesuai protokol etik penelitian.',
-            'Memposisikan mencit pada meja bedah sesuai prosedur.',
-            'Melakukan pembedahan pada bagian abdomen secara hati-hati untuk membuka rongga perut.',
-            'Mengamati organ-organ dalam, seperti hati, lambung, usus, ginjal, limpa, dan organ lainnya.',
-            'Mengidentifikasi bentuk, warna, ukuran, serta kondisi organ secara makroskopis.',
-            'Melakukan pengambilan organ apabila diperlukan sesuai tujuan praktikum.',
-            'Mendokumentasikan hasil pengamatan dan mencatat karakteristik organ yang ditemukan.',
-            'Membersihkan area kerja dan membuang limbah biologis sesuai prosedur laboratorium.'
-        ],
-        'images' => [
-            'assets/mencit/1.jpeg',
-            'assets/mencit/2.jpeg',
-        ],
-        'svg_configs' => [
-            ['label' => '1/2 • PROSEDUR ETIK & PEMBEDAHAN ABDOMEN', 'c1' => '#115e59', 'c2' => '#0d9488', 'type' => 'workshop'],
-            ['label' => '2/2 • IDENTIFIKASI MAKROSKOPIS ORGAN DALAM', 'c1' => '#065f46', 'c2' => '#14b8a6', 'type' => 'seminar']
-        ]
-    ],
-    [
-        'id' => 16,
-        'category' => 'riset',
-        'badge' => 'Penelitian Skripsi • Mikrobiologi Farmasi',
-        'institution' => 'Tugas Akhir Sarjana Farmasi — Universitas Esa Unggul',
-        'title' => 'Skripsi: Fermentasi Sari Buah Anggur Menjadi Vinegar & Uji Antibakteri',
-        'shortDesc' => 'Penelitian fermentasi dua tahap (Saccharomyces cerevisiae & Acetobacter aceti) menghasilkan vinegar sari buah anggur serta pengujian daya hambat terhadap E. coli dan S. aureus.',
-        'tags' => ['Penelitian Skripsi', 'Fermentasi Vinegar', 'Uji Antibakteri', 'E. coli & S. aureus'],
-        'tasks' => [
-            'Persiapan Sampel Buah Anggur: Pemilihan, pencucian, penimbangan, penghalusan, dan penyaringan buah anggur untuk memperoleh sari buah.',
-            'Persiapan Media dan Inokulum: Pembuatan media PDA, NA, MHA, PDB, dan NB, dilanjutkan dengan peremajaan serta pembuatan inokulum Saccharomyces cerevisiae dan Acetobacter aceti.',
-            'Fermentasi Alkohol: Fermentasi sari buah anggur menggunakan Saccharomyces cerevisiae selama 10 hari dalam kondisi anaerob.',
-            'Fermentasi Asam Asetat: Melanjutkan fermentasi menggunakan Acetobacter aceti selama 7 hari dalam kondisi aerob hingga menghasilkan vinegar.',
-            'Pengujian Karakteristik dan Aktivitas Antibakteri: Melakukan pengukuran pH, skrining fitokimia, serta pengujian aktivitas antibakteri terhadap E. coli dan S. aureus menggunakan metode difusi cakram.',
-            'Pengamatan dan Analisis Hasil: Mengukur diameter zona hambat yang terbentuk, mencatat hasil pengujian, dan melakukan analisis data.'
-        ],
-        'images' => [
-            'assets/skripsi/1.jpeg',
-            'assets/skripsi/2.jpeg',
-            'assets/skripsi/3.jpeg',
-            'assets/skripsi/4.jpeg',
-            'assets/skripsi/5.jpeg',
-            'assets/skripsi/6.jpeg',
-            'assets/skripsi/7.jpeg',
-            'assets/skripsi/8.jpeg',
-            'assets/skripsi/9.jpeg',
-            'assets/skripsi/10.jpeg',
-            'assets/skripsi/11.jpeg',
-            'assets/skripsi/12.jpeg',
-        ],
-        'svg_configs' => [
-            ['label' => '1/3 • FERMENTASI S. CEREVISIAE & A. ACETI', 'c1' => '#064e3b', 'c2' => '#0d9488', 'type' => 'compounding'],
-            ['label' => '2/3 • UJI DIFUSI CAKRAM E. COLI & S. AUREUS', 'c1' => '#0e7490', 'c2' => '#10b981', 'type' => 'workshop'],
-            ['label' => '3/3 • SKRINING FITOKIMIA & ANALISIS ZONA HAMBAT', 'c1' => '#0f766e', 'c2' => '#06b6d4', 'type' => 'seminar']
-        ]
-    ],
-];
-
-$certificates = [
-    [
-        'id' => 1,
-        'category' => 'klinis',
-        'badge' => 'Workshop IAI • Mei 2026',
-        'year' => '2026',
-        'credentialId' => 'IAI PC Jakarta Barat • 22–25 Mei 2026',
-        'title' => 'Workshop Manajemen & Pelayanan Kefarmasian',
-        'issuer' => 'Ikatan Apoteker Indonesia (IAI) PC Jakarta Barat & Universitas Esa Unggul',
-        'description' => 'Sertifikat partisipasi sebagai Peserta dalam kegiatan Workshop Manajemen & Pelayanan Kefarmasian yang diselenggarakan oleh Ikatan Apoteker Indonesia (IAI) Pengurus Cabang Jakarta Barat bekerja sama dengan Universitas Esa Unggul pada 22, 23, dan 25 Mei 2026.',
-        'highlights' => [
-            'Mendalami tata kelola manajemen perbekalan farmasi dan standar mutu pelayanan kefarmasian terkini.',
-            'Diselenggarakan oleh IAI PC Jakarta Barat bersama Program Studi Farmasi Universitas Esa Unggul.',
-            'Memperkuat kesiapan praktik pelayanan obat yang aman, efektif, dan berorientasi pada keselamatan pasien.'
-        ],
-        'image' => 'assets/sertifikat/1.jpg',
-        'svg_config' => [
-            'header' => 'SERTIFIKAT WORKSHOP IAI',
-            'issuer' => 'IAI PC Jakarta Barat • Universitas Esa Unggul',
-            'subtitle' => 'Workshop Manajemen & Pelayanan Kefarmasian',
-            'year' => '2026',
-            'c1' => '#064e3b',
-            'c2' => '#0d9488'
-        ]
-    ],
-    [
-        'id' => 2,
-        'category' => 'klinis',
-        'badge' => 'Panitia Semnas • SKP IAI',
-        'year' => '2024',
-        'credentialId' => '99/PSF/SERTIF/FIKES/VII/2024 • SKP IAI: 4730/F.V/REG-KT.03.02/2024',
-        'title' => 'Panitia Seminar Nasional Farmasi: Preventing Diabetes Early',
-        'issuer' => 'Program Studi Farmasi FIKES — Universitas Esa Unggul',
-        'description' => 'Sertifikat sebagai Panitia dalam kegiatan Seminar Nasional Farmasi bertema “Healthy Life Choice: Preventing Diabetes Early” yang diselenggarakan oleh Program Studi Farmasi Universitas Esa Unggul pada 18 Juli 2024 (Terakreditasi SKP IAI).',
-        'highlights' => [
-            'Berkontribusi aktif sebagai panitia pelaksana seminar nasional terakreditasi Ikatan Apoteker Indonesia (IAI).',
-            'Mendalami wawasan klinis mengenai pencegahan dini diabetes melitus dan pemilihan gaya hidup sehat.',
-            'Mengasah koordinasi tim lintas divisi dan manajemen acara ilmiah kefarmasian.'
-        ],
-        'image' => 'assets/sertifikat/2.jpeg',
-        'svg_config' => [
-            'header' => 'SERTIFIKAT PANITIA SEMINAR NASIONAL',
-            'issuer' => 'Program Studi Farmasi • Universitas Esa Unggul',
-            'subtitle' => 'Healthy Life Choice: Preventing Diabetes Early',
-            'year' => '2024',
-            'c1' => '#0f766e',
-            'c2' => '#0891b2'
-        ]
-    ],
-    [
-        'id' => 3,
-        'category' => 'klinis',
-        'badge' => 'Webinar Farmasi • SKP IAI',
-        'year' => '2023',
-        'credentialId' => '45/PSF/SERTIF/FIKES/XI/2023 • SKP IAI: Kep-250/SKP/PD.IAI/DKI.JKT/2226/XI/2023',
-        'title' => 'Webinar Farmasi: Green Isolate and Extraction',
-        'issuer' => 'Program Studi Farmasi FIKES — Universitas Esa Unggul',
-        'description' => 'Sertifikat sebagai Peserta (2 SKP IAI) dalam kegiatan Webinar Farmasi bertopik “Green Isolate and Extraction: Pengembangan Ekstraksi Hijau & Metode Analisis Senyawa Hasil Isolasi Bahan Alam” pada 25 November 2023.',
-        'highlights' => [
-            'Mempelajari metode ekstraksi ramah lingkungan (green extraction) untuk bahan alam farmasi.',
-            'Memahami teknik pemisahan dan analisis senyawa aktif hasil isolasi bahan alam.',
-            'Terakreditasi SKP Ikatan Apoteker Indonesia (IAI) PD DKI Jakarta.'
-        ],
-        'image' => 'assets/sertifikat/3.jpg',
-        'svg_config' => [
-            'header' => 'SERTIFIKAT WEBINAR FARMASI',
-            'issuer' => 'Program Studi Farmasi • Universitas Esa Unggul',
-            'subtitle' => 'Green Isolate and Extraction (2 SKP IAI)',
-            'year' => '2023',
-            'c1' => '#047857',
-            'c2' => '#10b981'
-        ]
-    ],
-    [
-        'id' => 4,
-        'category' => 'klinis',
-        'badge' => 'Semnas Pharmavaganza • SKP IAI & PAFI',
-        'year' => '2023',
-        'credentialId' => '21/PSF/FIKES-SEMNAS/VII/2023 • SKP IAI & PAFI DKI Jakarta',
-        'title' => 'Seminar Nasional Pharmavaganza 2023: High Cholesterol',
-        'issuer' => 'Program Studi Farmasi FIKES — Universitas Esa Unggul',
-        'description' => 'Sertifikat sebagai Peserta dalam Seminar Nasional Dies Natalis Ke-6 Farmasi Universitas Esa Unggul (Pharmavaganza 2023) bertopik “High Cholesterol: Prevention and Treatment” pada 7 Juli 2023 (Terakreditasi SKP IAI & PAFI).',
-        'highlights' => [
-            'Mendalami tata laksana terapi farmakologis dan non-farmakologis untuk pencegahan serta pengobatan hiperkolesterolemia.',
-            'Terakreditasi 2 SKP IAI (Kep-133/SKP/PD.IAI/DKI.JKT/2226/VII/2023) dan 2 SKP PAFI (01.040/SK.SKP/PAFI/PD.DKI/VII/2023).',
-            'Memperkuat pemahaman farmakoterapi klinis penyakit kardiovaskular dan metabolik.'
-        ],
-        'image' => 'assets/sertifikat/4.jpg',
-        'svg_config' => [
-            'header' => 'SERTIFIKAT PHARMAVAGANZA 2023',
-            'issuer' => 'Program Studi Farmasi • Universitas Esa Unggul',
-            'subtitle' => 'High Cholesterol: Prevention and Treatment',
-            'year' => '2023',
-            'c1' => '#065f46',
-            'c2' => '#06b6d4'
-        ]
-    ],
-    [
-        'id' => 5,
-        'category' => 'seminar',
-        'badge' => 'Webinar Kesehatan • Yapindo',
-        'year' => '2023',
-        'credentialId' => 'Yapindo Leap Ahead • Virtual Learning',
-        'title' => 'Webinar Series ICT Ilmu Kedokteran dan Kesehatan',
-        'issuer' => 'Yapindo (Leap Ahead)',
-        'description' => 'E-Sertifikat sebagai Peserta Webinar dalam kegiatan Virtual Learning Series ICT Ilmu Kedokteran dan Kesehatan dengan tema “Platform Pembelajaran dan Pelatihan Digital” melalui Zoom Cloud Meeting.',
-        'highlights' => [
-            'Mengikuti pemanfaatan teknologi informasi dan komunikasi (ICT) untuk pembelajaran serta pelatihan tenaga kesehatan.',
-            'Adaptif terhadap pemanfaatan platform digital dalam pengembangan kompetensi kefarmasian.'
-        ],
-        'image' => 'assets/sertifikat/5.jpg',
-        'svg_config' => [
-            'header' => 'E-SERTIFIKAT WEBINAR KESEHATAN',
-            'issuer' => 'Yapindo — Leap Ahead',
-            'subtitle' => 'Series ICT Ilmu Kedokteran dan Kesehatan',
-            'year' => '2023',
-            'c1' => '#0e7490',
-            'c2' => '#14b8a6'
-        ]
-    ],
-    [
-        'id' => 6,
-        'category' => 'umum',
-        'badge' => 'Kepemimpinan Farmasi • ISMAFARSI',
-        'year' => '2022',
-        'credentialId' => 'LK 1 ISMAFARSI • HMJ Farmasi UEU',
-        'title' => 'Latihan Kepemimpinan 1 ISMAFARSI',
-        'issuer' => 'HMJ Farmasi Universitas Esa Unggul & ISMAFARSI Jabodelata',
-        'description' => 'Sertifikat partisipasi sebagai Peserta dalam acara Latihan Kepemimpinan 1 ISMAFARSI bertema “Membentuk Sikap dan Etika Kepemimpinan Mahasiswa Farmasi yang Responsif dan Kompeten” pada 19–20 September 2022.',
-        'highlights' => [
-            'Membangun sikap kepemimpinan, etika profesi, dan kepekaan sosial sebagai calon tenaga kefarmasian.',
-            'Diselenggarakan oleh Himpunan Mahasiswa Jurusan (HMJ) Farmasi Universitas Esa Unggul bersama Koordinator Wilayah ISMAFARSI Jabodelata.'
-        ],
-        'image' => 'assets/sertifikat/6.jpeg',
-        'svg_config' => [
-            'header' => 'LATIHAN KEPEMIMPINAN 1 ISMAFARSI',
-            'issuer' => 'HMJ Farmasi UEU • ISMAFARSI Jabodelata',
-            'subtitle' => 'Etika Kepemimpinan Mahasiswa Farmasi',
-            'year' => '2022',
-            'c1' => '#115e59',
-            'c2' => '#0d9488'
-        ]
-    ],
-    [
-        'id' => 7,
-        'category' => 'seminar',
-        'badge' => 'Seminar Kewirausahaan • 2023',
-        'year' => '2023',
-        'credentialId' => 'PAMU UEU • 8 Desember 2023',
-        'title' => 'Seminar Kewirausahaan: Membangun Ide Bisnis dari Nol',
-        'issuer' => 'PAMU — Universitas Esa Unggul',
-        'description' => 'Sertifikat partisipasi dalam Seminar Kewirausahaan bertema “Membangun Ide Bisnis dari Nol” yang diselenggarakan oleh Pusat Aktivitas Mahasiswa dan Umum (PAMU) Universitas Esa Unggul pada 8 Desember 2023.',
-        'highlights' => [
-            'Mempelajari perencanaan model bisnis, inovasi produk, dan pengelolaan usaha dari tahap awal.',
-            'Menunjang wawasan kewirausahaan di bidang pengelolaan apotek maupun produk kesehatan.'
-        ],
-        'image' => 'assets/sertifikat/7.jpg',
-        'svg_config' => [
-            'header' => 'SERTIFIKAT SEMINAR KEWIRAUSAHAAN',
-            'issuer' => 'PAMU • Universitas Esa Unggul',
-            'subtitle' => 'Membangun Ide Bisnis dari Nol',
-            'year' => '2023',
-            'c1' => '#0f766e',
-            'c2' => '#10b981'
-        ]
-    ],
-    [
-        'id' => 8,
-        'category' => 'seminar',
-        'badge' => 'Kuliah Umum • Oktober 2023',
-        'year' => '2023',
-        'credentialId' => 'PAMU UEU • 27 Oktober 2023',
-        'title' => 'Kuliah Umum Kewirausahaan: Wirausaha Unggul',
-        'issuer' => 'PAMU — Universitas Esa Unggul',
-        'description' => 'Sertifikat sebagai Peserta pada kegiatan Kuliah Umum Kewirausahaan bertema “Membangun dan Mengembangkan Wirausaha Unggul” yang diselenggarakan di Universitas Esa Unggul pada 27 Oktober 2023.',
-        'highlights' => [
-            'Mengembangkan pola pikir inovatif, kemandirian profesional, dan strategi pengembangan usaha.',
-            'Bagian dari rangkaian kegiatan Dies Natalis Universitas Esa Unggul.'
-        ],
-        'image' => 'assets/sertifikat/8.jpg',
-        'svg_config' => [
-            'header' => 'SERTIFIKAT KULIAH UMUM',
-            'issuer' => 'PAMU • Universitas Esa Unggul',
-            'subtitle' => 'Membangun dan Mengembangkan Wirausaha Unggul',
-            'year' => '2023',
-            'c1' => '#047857',
-            'c2' => '#0891b2'
-        ]
-    ],
-    [
-        'id' => 9,
-        'category' => 'umum',
-        'badge' => 'Pengabdian Masyarakat • 2023',
-        'year' => '2023',
-        'credentialId' => 'LDK IKMI UEU KHI • Ramadhan 1444 H',
-        'title' => 'Kegiatan Sosial Pembagian Takjil Ramadhan 1444 H',
-        'issuer' => 'LDK IKMI UEU — Kampus Bekasi',
-        'description' => 'Certificate of Participation sebagai Peserta dalam kegiatan sosial pembagian takjil yang diselenggarakan oleh LDK IKMI Universitas Esa Unggul Kampus Bekasi dalam rangkaian acara Bulan Ramadhan 1444 H / 2023 M.',
-        'highlights' => [
-            'Berpartisipasi aktif dalam kegiatan pengabdian dan kepedulian sosial kepada masyarakat sekitar.',
-            'Melatih kerja sama tim dan komunikasi lapangan dalam kegiatan kemahasiswaan.'
-        ],
-        'image' => 'assets/sertifikat/9.jpg',
-        'svg_config' => [
-            'header' => 'CERTIFICATE OF PARTICIPATION',
-            'issuer' => 'LDK IKMI • Universitas Esa Unggul Bekasi',
-            'subtitle' => 'Kegiatan Sosial Ramadhan 1444 H / 2023 M',
-            'year' => '2023',
-            'c1' => '#065f46',
-            'c2' => '#14b8a6'
-        ]
-    ],
-    [
-        'id' => 10,
-        'category' => 'umum',
-        'badge' => 'Pre-University Program • 2022',
-        'year' => '2022',
-        'credentialId' => 'UEU Pre-University TA 2022/2023 • 26 Juli 2022',
-        'title' => 'Pre-University Program: How to Prepare Yourself in Digital World',
-        'issuer' => 'Bidang Kemahasiswaan & Alumni — Universitas Esa Unggul',
-        'description' => 'Sertifikat sebagai Peserta Pre-University Program TA 2022/2023 bertema “How to Prepare Yourself in Digital World” yang diselenggarakan oleh Wakil Rektor Bidang Kemahasiswaan & Alumni Universitas Esa Unggul pada 26 Juli 2022.',
-        'highlights' => [
-            'Mempersiapkan kesiapan literasi digital, etika profesional, dan adaptasi teknologi di lingkungan akademik maupun dunia kerja.',
-            'Pelatihan dibawakan oleh Coach & Trainer Hanif Thamrin, M.A.'
-        ],
-        'image' => 'assets/sertifikat/10.jpg',
-        'svg_config' => [
-            'header' => 'SERTIFIKAT PRE-UNIVERSITY PROGRAM',
-            'issuer' => 'Universitas Esa Unggul • TA 2022/2023',
-            'subtitle' => 'How to Prepare Yourself in Digital World',
-            'year' => '2022',
-            'c1' => '#0e7490',
-            'c2' => '#06b6d4'
-        ]
-    ],
-    [
-        'id' => 11,
-        'category' => 'klinis',
-        'badge' => 'Training Medis • Juni 2024',
-        'year' => '2024',
-        'credentialId' => 'Perpustakaan UEU • 7 Juni 2024',
-        'title' => 'Training Access Medicine McGraw Hill Medical',
-        'issuer' => 'Perpustakaan Universitas Esa Unggul',
-        'description' => 'Sertifikat partisipasi sebagai Peserta dalam kegiatan pelatihan “Training Access Medicine McGraw Hill Medical” yang diselenggarakan oleh Perpustakaan Universitas Esa Unggul pada 7 Juni 2024.',
-        'highlights' => [
-            'Menguasai penelusuran literatur klinis, referensi obat, dan jurnal medis berbasis bukti (evidence-based medicine) melalui platform McGraw Hill Medical.',
-            'Mendukung akurasi pencarian informasi obat (PIO) dan referensi farmakoterapi klinis.'
-        ],
-        'image' => 'assets/sertifikat/11.jpeg',
-        'svg_config' => [
-            'header' => 'SERTIFIKAT TRAINING LITERATUR MEDIS',
-            'issuer' => 'Perpustakaan • Universitas Esa Unggul',
-            'subtitle' => 'Access Medicine McGraw Hill Medical',
-            'year' => '2024',
-            'c1' => '#065f46',
-            'c2' => '#0d9488'
-        ]
-    ],
-    [
-        'id' => 12,
-        'category' => 'umum',
-        'badge' => 'Sertifikasi Bahasa • TOEFL PBT',
-        'year' => '2023',
-        'credentialId' => 'eli-ueu-20220311167 • Skor 470',
-        'title' => 'TOEFL PBT Prediction Certificate (Score: 470)',
-        'issuer' => 'English Language Institute GMU Indonesia & Universitas Esa Unggul',
-        'description' => 'Sertifikat kelulusan tes TOEFL PBT Prediction yang diselenggarakan oleh English Language Institute GMU Indonesia bekerja sama dengan Universitas Esa Unggul pada 1 Februari 2023 dengan perolehan skor 470.',
-        'highlights' => [
-            'Memiliki kemampuan pemahaman literatur ilmiah, jurnal farmasi internasional, dan monografi obat berbahasa Inggris.',
-            'Terverifikasi resmi dengan nomor seri eli-ueu-20220311167.'
-        ],
-        'image' => 'assets/sertifikat/12.jpg',
-        'svg_config' => [
-            'header' => 'TOEFL PREDICTION CERTIFICATE',
-            'issuer' => 'ELI GMU Indonesia • Universitas Esa Unggul',
-            'subtitle' => 'TOEFL PBT Prediction Score: 470',
-            'year' => '2023',
-            'c1' => '#0e7490',
-            'c2' => '#0891b2'
-        ]
-    ],
-    [
-        'id' => 13,
-        'category' => 'umum',
-        'badge' => 'Pelatihan ESQ • 30 Episode',
-        'year' => '2023',
-        'credentialId' => 'Ruang Pelatihan by ESQ • 300 Menit',
-        'title' => 'E-Certificate Pelatihan ESQ: Inner Power',
-        'issuer' => 'Ruang Pelatihan by ESQ — Dr. (H.C.) Ary Ginanjar Agustian',
-        'description' => 'E-Certificate penyelesaian 30 episode program Ruang Pelatihan by ESQ bertema “Inner Power” dengan total durasi pembelajaran 300 menit.',
-        'highlights' => [
-            'Membangun kecerdasan emosional, integritas pribadi, dan ketangguhan mental dalam menghadapi tekanan kerja.',
-            'Menunjang sikap profesional dan pelayanan empatik di lingkungan rumah sakit.'
-        ],
-        'image' => 'assets/sertifikat/13.jpg',
-        'svg_config' => [
-            'header' => 'E-CERTIFICATE RUANG PELATIHAN ESQ',
-            'issuer' => 'ESQ Leadership Center',
-            'subtitle' => 'Inner Power (30 Episode • 300 Menit)',
-            'year' => '2023',
-            'c1' => '#047857',
-            'c2' => '#10b981'
-        ]
-    ],
-    [
-        'id' => 14,
-        'category' => 'umum',
-        'badge' => 'Pelatihan ESQ • 10 Episode',
-        'year' => '2023',
-        'credentialId' => 'Ruang Pelatihan by ESQ • 100 Menit',
-        'title' => 'E-Certificate Pelatihan ESQ: Outstanding Mentality 1',
-        'issuer' => 'Ruang Pelatihan by ESQ — Dr. (H.C.) Ary Ginanjar Agustian',
-        'description' => 'E-Certificate penyelesaian 10 episode program Ruang Pelatihan by ESQ bertema “Outstanding Mentality 1” dengan total durasi pembelajaran 100 menit.',
-        'highlights' => [
-            'Membentuk mentalitas unggul, proaktif, dan berorientasi pada kualitas hasil kerja.',
-            'Memperkuat etos kerja disiplin dan tanggung jawab tinggi.'
-        ],
-        'image' => 'assets/sertifikat/14.jpg',
-        'svg_config' => [
-            'header' => 'E-CERTIFICATE RUANG PELATIHAN ESQ',
-            'issuer' => 'ESQ Leadership Center',
-            'subtitle' => 'Outstanding Mentality 1 (10 Episode)',
-            'year' => '2023',
-            'c1' => '#115e59',
-            'c2' => '#14b8a6'
-        ]
-    ],
-    [
-        'id' => 15,
-        'category' => 'seminar',
-        'badge' => 'Career Development • Maret 2023',
-        'year' => '2023',
-        'credentialId' => 'UEU Career Webinar • 9 Maret 2023',
-        'title' => 'Webinar Pengembangan Diri: How to Learn Anything',
-        'issuer' => 'Universitas Esa Unggul',
-        'description' => 'Sertifikat sebagai Peserta dalam webinar bertema “How to Learn Anything: Don\'t be Irrelevant” bersama Caecilia Marshela Sutanto, S.Psi (Senior HRBP Manager Kredit Pintar Indonesia) pada 9 Maret 2023.',
-        'highlights' => [
-            'Mengasah kemampuan belajar cepat (agile learning) dalam memahami prosedur baru dan perkembangan ilmu kefarmasian.',
-            'Memahami kesiapan kompetensi yang dibutuhkan oleh rekruter dan HRD profesional.'
-        ],
-        'image' => 'assets/sertifikat/15.jpg',
-        'svg_config' => [
-            'header' => 'SERTIFIKAT PENGEMBANGAN DIRI',
-            'issuer' => 'Universitas Esa Unggul',
-            'subtitle' => 'How to Learn Anything: Don\'t be Irrelevant',
-            'year' => '2023',
-            'c1' => '#0f766e',
-            'c2' => '#06b6d4'
-        ]
-    ],
-    [
-        'id' => 16,
-        'category' => 'seminar',
-        'badge' => 'Networking & Karier • Maret 2023',
-        'year' => '2023',
-        'credentialId' => 'UEU Career Webinar • 3 Maret 2023',
-        'title' => 'Webinar: Networking — Why It Matters and How To Do It Better',
-        'issuer' => 'Universitas Esa Unggul',
-        'description' => 'Sertifikat sebagai Peserta dalam webinar bertema “Networking: Why It Matters and How To Do It Better” bersama Trio Danito (MNC Bank Customer Experience Manager) pada 3 Maret 2023.',
-        'highlights' => [
-            'Membangun jejaring komunikasi profesional lintas profesi dan berorientasi pada pelayanan prima (customer experience).',
-            'Mendukung keterampilan koordinasi dengan sesama tenaga kesehatan di lingkungan kerja.'
-        ],
-        'image' => 'assets/sertifikat/16.jpg',
-        'svg_config' => [
-            'header' => 'SERTIFIKAT WEBINAR PROFESIONAL',
-            'issuer' => 'Universitas Esa Unggul',
-            'subtitle' => 'Networking: Why It Matters & How To Do It Better',
-            'year' => '2023',
-            'c1' => '#064e3b',
-            'c2' => '#0d9488'
-        ]
-    ],
-    [
-        'id' => 17,
-        'category' => 'seminar',
-        'badge' => 'Public Speaking • Maret 2023',
-        'year' => '2023',
-        'credentialId' => 'UEU Communication Webinar • 1 Maret 2023',
-        'title' => 'Webinar: How To Speak So That People Want To Listen',
-        'issuer' => 'Universitas Esa Unggul',
-        'description' => 'Sertifikat sebagai Peserta dalam webinar bertema “How To Speak So That People Want To Listen” bersama Ahsanul Bisri, S.Ag (Public Speaking Mentor) pada 1 Maret 2023.',
-        'highlights' => [
-            'Meningkatkan teknik komunikasi verbal yang jelas, terstruktur, dan persuasif.',
-            'Sangat relevan untuk penyampaian informasi penggunaan obat (PIO) dan edukasi kepada pasien.'
-        ],
-        'image' => 'assets/sertifikat/17.jpg',
-        'svg_config' => [
-            'header' => 'SERTIFIKAT PUBLIC SPEAKING',
-            'issuer' => 'Universitas Esa Unggul',
-            'subtitle' => 'How To Speak So That People Want To Listen',
-            'year' => '2023',
-            'c1' => '#0e7490',
-            'c2' => '#10b981'
-        ]
-    ],
-    [
-        'id' => 18,
-        'category' => 'seminar',
-        'badge' => 'Seminar Kewirausahaan • Oktober 2023',
-        'year' => '2023',
-        'credentialId' => 'LKKPK UEU • 6 Oktober 2023',
-        'title' => 'Seminar Kewirausahaan: Sukses Berwirausaha Dengan Waralaba',
-        'issuer' => 'LKKPK — Universitas Esa Unggul',
-        'description' => 'Sertifikat sebagai Peserta dalam Seminar Kewirausahaan bertema “Sukses Berwirausaha Dengan Waralaba” yang diselenggarakan oleh LKKPK Universitas Esa Unggul pada 6 Oktober 2023.',
-        'highlights' => [
-            'Memahami sistem operasional standar dan manajemen bisnis berbasis waralaba (franchise).',
-            'Menambah wawasan terkait pengelolaan jaringan ritel farmasi atau apotek waralaba.'
-        ],
-        'image' => 'assets/sertifikat/18.jpg',
-        'svg_config' => [
-            'header' => 'SERTIFIKAT SEMINAR KEWIRAUSAHAAN',
-            'issuer' => 'LKKPK • Universitas Esa Unggul',
-            'subtitle' => 'Sukses Berwirausaha Dengan Waralaba',
-            'year' => '2023',
-            'c1' => '#047857',
-            'c2' => '#0891b2'
-        ]
-    ],
-    [
-        'id' => 19,
-        'category' => 'umum',
-        'badge' => 'Literasi Digital Nasional • Kominfo',
-        'year' => '2021',
-        'credentialId' => '9570589/6-14461/LITDIG/2021 • 14 Oktober 2021',
-        'title' => 'Literasi Digital Nasional: Indonesia Makin Cakap Digital',
-        'issuer' => 'Kementerian Komunikasi dan Informatika RI & Siberkreasi',
-        'description' => 'Sertifikat partisipasi sebagai Peserta dalam kegiatan Literasi Digital Nasional “Untuk Indonesia #MakinCakapDigital” berdurasi 3 Jam Pelajaran yang diselenggarakan oleh Kemenkominfo RI dan Siberkreasi pada 14 Oktober 2021.',
-        'highlights' => [
-            'Menguasai etika digital, keamanan data, dan kecakapan pemanfaatan teknologi informasi secara bertanggung jawab.',
-            'Mendukung ketelitian dalam pengoperasian sistem informasi manajemen farmasi dan pencatatan digital.'
-        ],
-        'image' => 'assets/sertifikat/19.jpg',
-        'svg_config' => [
-            'header' => 'SERTIFIKAT LITERASI DIGITAL NASIONAL',
-            'issuer' => 'Kemenkominfo RI • Siberkreasi',
-            'subtitle' => 'Untuk Indonesia #MakinCakapDigital',
-            'year' => '2021',
-            'c1' => '#065f46',
-            'c2' => '#06b6d4'
-        ]
-    ],
-    [
-        'id' => 20,
-        'category' => 'klinis',
-        'badge' => 'Panitia Webinar & Workshop • SKP IAI',
-        'year' => '2023',
-        'credentialId' => '06/PSF/SERTIF/FIKES/VIII/2023 • SKP IAI: Kep-57/SKP/PD.IAI/DKI.JKT/2226/VII/2023',
-        'title' => 'Panitia Webinar & Workshop: The Importance Of Communication In Pharmacy Service',
-        'issuer' => 'Program Studi Farmasi FIKES — Universitas Esa Unggul',
-        'description' => 'Sertifikat sebagai Panitia dalam kegiatan Webinar dan Workshop bertema “The Importance Of Communication In Pharmacy Service” yang diselenggarakan oleh Program Studi Farmasi Universitas Esa Unggul pada 5 Agustus 2023 (Terakreditasi SKP IAI).',
-        'highlights' => [
-            'Berkontribusi aktif sebagai panitia pelaksana kegiatan ilmiah kefarmasian yang terakreditasi Ikatan Apoteker Indonesia (IAI).',
-            'Mendalami pentingnya komunikasi terapeutik yang efektif dan empatik dalam pelayanan informasi obat (PIO) kepada pasien.',
-            'Melatih koordinasi tim serta pengelolaan teknis acara webinar dan workshop.'
-        ],
-        'image' => 'assets/sertifikat/20.jpeg',
-        'svg_config' => [
-            'header' => 'SERTIFIKAT PANITIA WEBINAR & WORKSHOP',
-            'issuer' => 'Program Studi Farmasi • Universitas Esa Unggul',
-            'subtitle' => 'The Importance Of Communication In Pharmacy Service',
-            'year' => '2023',
-            'c1' => '#047857',
-            'c2' => '#06b6d4'
-        ]
-    ]
-];
-
-$educations = [
-    ['period' => '2022 – 2026', 'institution' => 'Universitas Esa Unggul', 'major' => 'Program Studi S1 Farmasi', 'level' => 'Sarjana Farmasi', 'highlight' => true],
-    ['period' => '2019 – 2022', 'institution' => 'SMA Negeri 6 Bekasi', 'major' => 'Jurusan Ilmu Pengetahuan Alam (IPA)', 'level' => 'Pendidikan Menengah Atas', 'highlight' => false],
-    ['period' => '2016 – 2019', 'institution' => 'SMP Negeri 9 Bekasi', 'major' => 'Pendidikan Menengah Pertama', 'level' => '', 'highlight' => false],
-    ['period' => '2010 – 2016', 'institution' => 'SD Negeri Jatiasih X', 'major' => 'Pendidikan Dasar', 'level' => '', 'highlight' => false]
-];
-
-$skills = [
-    ['category' => 'hard', 'icon' => 'pipette', 'title' => 'Dispensing dan Peracikan Obat', 'desc' => 'Penghitungan dosis akurat, pencampuran, dan pengemasan sediaan racikan sesuai resep dokter.'],
-    ['category' => 'hard', 'icon' => 'flask-conical', 'title' => 'Formulasi & Evaluasi Sediaan Farmasi', 'desc' => 'Pembuatan sediaan salep, pasta, krim, gel, suspensi, emulsi, parfum serta uji mutu fisik sediaan.'],
-    ['category' => 'hard', 'icon' => 'pills', 'title' => 'Penyiapan Obat', 'desc' => 'Pengambilan, pengecekan etiket, dan penyiapan sediaan farmasi sesuai kebutuhan pelayanan.'],
-    ['category' => 'hard', 'icon' => 'boxes', 'title' => 'Pengelolaan Persediaan Obat', 'desc' => 'Pemantauan ketersediaan obat, masa kedaluwarsa (FEFO/FIFO), dan kontrol mutu perbekalan.'],
-    ['category' => 'hard', 'icon' => 'archive', 'title' => 'Penataan dan Penyimpanan Obat', 'desc' => 'Klasifikasi berdasarkan bentuk sediaan, alfabetis, stabilitas suhu, dan pelabelan LASA/High Alert.'],
-    ['category' => 'hard', 'icon' => 'heart-pulse', 'title' => 'Pelayanan Kefarmasian', 'desc' => 'Pelaksanaan pelayanan obat di rumah sakit yang berorientasi pada keselamatan pasien (Patient Safety).'],
-    ['category' => 'hard', 'icon' => 'clipboard-list', 'title' => 'Pencatatan dan Pengelolaan Stok Obat', 'desc' => 'Dokumentasi kartu stok, mutasi barang masuk/keluar, dan pelaporan logistik farmasi.'],
-    ['category' => 'hard', 'icon' => 'file-spreadsheet', 'title' => 'Microsoft Office', 'desc' => 'Pengolahan data inventaris obat (Excel), penyusunan laporan (Word), dan presentasi (PowerPoint).'],
-    ['category' => 'soft', 'icon' => 'messages-square', 'title' => 'Komunikasi Efektif', 'desc' => 'Menyampaikan informasi secara jelas, empatik, dan profesional kepada rekan sejawat maupun pasien.'],
-    ['category' => 'soft', 'icon' => 'clock', 'title' => 'Manajemen Waktu', 'desc' => 'Mampu memprioritaskan tugas pelayanan resep dan administrasi secara efisien dan tepat waktu.'],
-    ['category' => 'soft', 'icon' => 'users-round', 'title' => 'Kerja Sama Tim & Individu', 'desc' => 'Mampu bekerja dalam tim instalasi farmasi maupun individu dengan baik dan konsisten.'],
-    ['category' => 'soft', 'icon' => 'badge-check', 'title' => 'Tanggung Jawab', 'desc' => 'Menjunjung tinggi etika profesi farmasi, integritas kerja, dan ketelitian dalam setiap tindakan.'],
-    ['category' => 'soft', 'icon' => 'refresh-cw', 'title' => 'Adaptif dan Fleksibilitas', 'desc' => 'Cepat beradaptasi dengan alur sistem pelayanan rumah sakit maupun dinamika beban kerja.']
-];
-
-$hard_count = count(array_filter($skills, fn($s) => $s['category'] === 'hard'));
-$soft_count = count(array_filter($skills, fn($s) => $s['category'] === 'soft'));
-
-// Handler Form Kontak
-$form_submitted = false;
-$sender_name = '';
-$sender_inst = '';
-$sender_msg = '';
-
-if ($_SERVER['REQUEST_METHOD'] === 'POST') {
-    $sender_name = trim($_POST['nama'] ?? '');
-    $sender_inst = trim($_POST['instansi'] ?? '');
-    $sender_msg  = trim($_POST['pesan'] ?? '');
-    if ($sender_name !== '' && $sender_msg !== '') {
-        $form_submitted = true;
-    }
-}
-?>
 <!DOCTYPE html>
 <html lang="id" class="scroll-smooth">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title><?= htmlspecialchars($profile['name']) ?> | Portofolio Farmasi & Pelayanan Kefarmasian</title>
+    <title>Selviana Aprilia | Portofolio Farmasi & Pelayanan Kefarmasian</title>
     <!-- Tailwind CSS -->
     <script src="https://cdn.tailwindcss.com"></script>
     <!-- Google Fonts: Inter, Plus Jakarta Sans & JetBrains Mono -->
@@ -1188,10 +180,9 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
                     <a href="#kontak" class="nav-link px-3.5 py-2 rounded-lg text-sm text-slate-600 hover:text-tealmed-700 hover:bg-emeraldmed-50/60 font-medium transition-colors">Kontak</a>
                 </nav>
 
-                    <button id="mobile-menu-btn" class="lg:hidden p-2.5 rounded-xl text-slate-600 hover:text-tealmed-700 hover:bg-emeraldmed-50 focus:outline-none" aria-label="Buka Menu">
-                        <i data-lucide="menu" class="w-6 h-6"></i>
-                    </button>
-                </div>
+                <button id="mobile-menu-btn" class="lg:hidden p-2.5 rounded-xl text-slate-600 hover:text-tealmed-700 hover:bg-emeraldmed-50 focus:outline-none" aria-label="Buka Menu">
+                    <i data-lucide="menu" class="w-6 h-6"></i>
+                </button>
             </div>
         </div>
 
@@ -1252,14 +243,14 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
                     <div class="relative group">
                         <div class="absolute -inset-2 bg-gradient-to-tr from-emeraldmed-200 via-white to-cyanmed-400 rounded-3xl blur-md opacity-30 group-hover:opacity-55 transition duration-500 no-print"></div>
                         <div class="relative w-52 h-64 sm:w-60 sm:h-72 rounded-2xl overflow-hidden bg-red-700 border-4 border-white/90 shadow-2xl">
-                            <img id="profile-photo" src="<?= htmlspecialchars($profile['photo']) ?>" alt="Pas Foto <?= htmlspecialchars($profile['name']) ?>" class="w-full h-full object-cover object-top transition-transform duration-500 group-hover:scale-105">
+                            <img id="profile-photo" src="assets/profile-selvi.jpeg" alt="Pas Foto Selviana Aprilia" class="w-full h-full object-cover object-top transition-transform duration-500 group-hover:scale-105">
                         </div>
                         <div class="absolute -bottom-3.5 left-1/2 -translate-x-1/2 bg-white px-4 py-1.5 rounded-full shadow-lg border border-emeraldmed-100 flex items-center gap-2 whitespace-nowrap">
                             <span class="relative flex h-2.5 w-2.5">
                                 <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emeraldmed-400 opacity-75"></span>
                                 <span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-emeraldmed-500"></span>
                             </span>
-                            <span class="text-xs font-bold text-slate-800"><?= htmlspecialchars($profile['status']) ?></span>
+                            <span class="text-xs font-bold text-slate-800">Siap Berkarier di Farmasi RS</span>
                         </div>
                     </div>
                 </div>
@@ -1268,27 +259,27 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
                 <div class="flex-1 text-center lg:text-left">
                     <div class="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-white/15 backdrop-blur-md border border-white/25 text-emeraldmed-100 font-mono text-xs font-semibold mb-4">
                         <i data-lucide="activity" class="w-4 h-4 text-cyanmed-400"></i>
-                        <span><?= htmlspecialchars($profile['badge']) ?></span>
+                        <span>PELAYANAN KEFARMASIAN &amp; FARMASI KLINIS</span>
                         <svg class="w-12 h-4 text-emeraldmed-200 hidden sm:inline" viewBox="0 0 80 24" fill="none">
                             <path class="ecg-line" d="M0 12 H20 L26 4 L34 20 L40 8 L45 12 H80" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
                         </svg>
                     </div>
 
                     <h1 class="font-display text-3xl sm:text-5xl lg:text-[3.4rem] font-extrabold text-white tracking-tight mb-3 leading-tight">
-                        <?= htmlspecialchars($profile['name']) ?>
+                        Selviana Aprilia
                     </h1>
                     
                     <p class="text-base sm:text-xl font-semibold text-emeraldmed-100 mb-5">
-                        <?= htmlspecialchars($profile['title']) ?> <span class="text-emeraldmed-200/70 mx-1.5 hidden sm:inline">|</span><br class="sm:hidden"> <?= htmlspecialchars($profile['subtitle']) ?>
+                        Sarjana Farmasi (S.Farm) — Universitas Esa Unggul <span class="text-emeraldmed-200/70 mx-1.5 hidden sm:inline">|</span><br class="sm:hidden"> Pelayanan Kefarmasian Rumah Sakit
                     </p>
 
                     <p class="text-emeraldmed-50/90 text-sm sm:text-base leading-relaxed max-w-2xl mx-auto lg:mx-0 mb-7">
-                        <?= htmlspecialchars($profile['hero_summary']) ?>
+                        Berdedikasi tinggi dalam menjamin keamanan, ketepatan dosis, dan mutu sediaan farmasi di rumah sakit. Berpengalaman dalam penyiapan obat, penataan penyimpanan berbasis standar mutu, serta proses peracikan dan formulasi sediaan yang teliti dan bertanggung jawab.
                     </p>
 
                     <!-- Quick Action Buttons -->
                     <div class="flex flex-wrap items-center justify-center lg:justify-start gap-3 mb-7 no-print">
-                        <a href="https://wa.me/<?= $profile['whatsapp'] ?>?text=Halo%20Selviana%20Aprilia,%20saya%20tertarik%20dengan%20portofolio%20kefarmasian%20Anda." target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-white hover:bg-emeraldmed-50 text-emeraldmed-900 text-sm font-bold shadow-lg transition-all hover:-translate-y-0.5">
+                        <a href="https://wa.me/628175240424?text=Halo%20Selviana%20Aprilia,%20saya%20tertarik%20dengan%20portofolio%20kefarmasian%20Anda." target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-white hover:bg-emeraldmed-50 text-emeraldmed-900 text-sm font-bold shadow-lg transition-all hover:-translate-y-0.5">
                             <i data-lucide="message-circle" class="w-4 h-4 text-emeraldmed-600 stroke-[2.3]"></i>
                             <span>Hubungi via WhatsApp</span>
                         </a>
@@ -1308,10 +299,10 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
                                 </div>
                                 <div class="truncate">
                                     <p class="text-[11px] text-emeraldmed-100/80 font-medium">Telepon / WA</p>
-                                    <p class="text-xs sm:text-sm font-bold text-white truncate"><?= htmlspecialchars($profile['phone']) ?></p>
+                                    <p class="text-xs sm:text-sm font-bold text-white truncate">0817-5240-424</p>
                                 </div>
                             </div>
-                            <button onclick="copyText('<?= $profile['phone'] ?>', 'Nomor telepon')" class="p-2 text-emeraldmed-100 hover:text-white hover:bg-white/15 rounded-lg transition-colors cursor-pointer no-print" title="Salin Nomor">
+                            <button onclick="copyText('0817-5240-424', 'Nomor telepon')" class="p-2 text-emeraldmed-100 hover:text-white hover:bg-white/15 rounded-lg transition-colors cursor-pointer no-print" title="Salin Nomor">
                                 <i data-lucide="copy" class="w-4 h-4"></i>
                             </button>
                         </div>
@@ -1323,10 +314,10 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
                                 </div>
                                 <div class="truncate">
                                     <p class="text-[11px] text-emeraldmed-100/80 font-medium">Email</p>
-                                    <p class="text-xs sm:text-sm font-bold text-white truncate"><?= htmlspecialchars($profile['email']) ?></p>
+                                    <p class="text-xs sm:text-sm font-bold text-white truncate">selvianaaprilia04@gmail.com</p>
                                 </div>
                             </div>
-                            <button onclick="copyText('<?= $profile['email'] ?>', 'Alamat email')" class="p-2 text-emeraldmed-100 hover:text-white hover:bg-white/15 rounded-lg transition-colors cursor-pointer no-print" title="Salin Email">
+                            <button onclick="copyText('selvianaaprilia04@gmail.com', 'Alamat email')" class="p-2 text-emeraldmed-100 hover:text-white hover:bg-white/15 rounded-lg transition-colors cursor-pointer no-print" title="Salin Email">
                                 <i data-lucide="copy" class="w-4 h-4"></i>
                             </button>
                         </div>
@@ -1337,7 +328,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
                             </div>
                             <div class="min-w-0">
                                 <p class="text-[11px] text-emeraldmed-100/80 font-medium">Domisili</p>
-                                <p class="text-xs sm:text-sm font-bold text-white truncate"><?= htmlspecialchars($profile['city']) ?></p>
+                                <p class="text-xs sm:text-sm font-bold text-white truncate">Jatiasih, Kota Bekasi</p>
                             </div>
                         </div>
                     </div>
@@ -1359,7 +350,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 
             <div class="bg-white rounded-3xl p-6 sm:p-8 lg:p-10 border border-slate-200/90 shadow-sm">
                 <p class="text-slate-600 text-base sm:text-lg leading-relaxed mb-8">
-                    <?= $profile['about_text'] ?>
+                    Saya merupakan lulusan <strong class="font-semibold text-slate-900">S1 Farmasi Universitas Esa Unggul</strong> yang memiliki minat untuk berkarier di bidang pelayanan kefarmasian, khususnya di rumah sakit. Memiliki pengalaman dalam penyiapan dan pengelolaan obat, penataan penyimpanan obat, serta proses peracikan dan formulasi berbagai sediaan farmasi. Dengan latar belakang pendidikan dan pengalaman tersebut, saya memiliki pemahaman mengenai sediaan farmasi, penggunaan obat, serta prinsip keamanan dan ketepatan dalam pelayanan kefarmasian. Berkomitmen untuk menjalankan tugas secara profesional, teliti, dan bertanggung jawab, serta terus mengembangkan pengetahuan dan keterampilan guna memberikan kontribusi positif bagi rumah sakit.
                 </p>
 
                 <!-- 3 Pilar Nilai Utama -->
@@ -1411,7 +402,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
                 <!-- Filter Kategori -->
                 <div class="flex flex-wrap items-center gap-2 no-print" role="tablist">
                     <button type="button" onclick="filterExperiences('all')" data-exp-filter="all" class="exp-filter-btn active px-4 py-2 rounded-full font-mono text-xs font-bold bg-tealmed-700 text-white shadow-md shadow-tealmed-700/20 transition-all cursor-pointer">
-                        Semua (<?= count($experiences) ?>)
+                        Semua (16)
                     </button>
                     <button type="button" onclick="filterExperiences('pelayanan')" data-exp-filter="pelayanan" class="exp-filter-btn px-4 py-2 rounded-full font-mono text-xs font-semibold bg-white text-slate-600 border border-slate-200 hover:border-tealmed-600 hover:text-tealmed-700 transition-all cursor-pointer">
                         Pelayanan RS
@@ -1419,7 +410,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
                     <button type="button" onclick="filterExperiences('praktikum')" data-exp-filter="praktikum" class="exp-filter-btn px-4 py-2 rounded-full font-mono text-xs font-semibold bg-white text-slate-600 border border-slate-200 hover:border-tealmed-600 hover:text-tealmed-700 transition-all cursor-pointer">
                         Praktikum Formulasi
                     </button>
-                    <button type="button" onclick="filterExperiences('riset')" data-exp-filter="organisasi" class="exp-filter-btn px-4 py-2 rounded-full font-mono text-xs font-semibold bg-white text-slate-600 border border-slate-200 hover:border-tealmed-600 hover:text-tealmed-700 transition-all cursor-pointer">
+                    <button type="button" onclick="filterExperiences('riset')" data-exp-filter="riset" class="exp-filter-btn px-4 py-2 rounded-full font-mono text-xs font-semibold bg-white text-slate-600 border border-slate-200 hover:border-tealmed-600 hover:text-tealmed-700 transition-all cursor-pointer">
                         Penelitian Skripsi
                     </button>
                 </div>
@@ -1446,7 +437,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
                 <!-- Filter Kategori Sertifikat -->
                 <div class="flex flex-wrap items-center gap-2 no-print" role="tablist">
                     <button type="button" onclick="filterCertificates('all')" data-cert-filter="all" class="cert-filter-btn active px-4 py-2 rounded-full font-mono text-xs font-bold bg-tealmed-700 text-white shadow-md shadow-tealmed-700/20 transition-all cursor-pointer">
-                        Semua (<?= count($certificates) ?>)
+                        Semua (20)
                     </button>
                     <button type="button" onclick="filterCertificates('klinis')" data-cert-filter="klinis" class="cert-filter-btn px-4 py-2 rounded-full font-mono text-xs font-semibold bg-white text-slate-600 border border-slate-200 hover:border-tealmed-600 hover:text-tealmed-700 transition-all cursor-pointer">
                         Klinis & Kefarmasian
@@ -1475,44 +466,58 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 
             <div class="bg-white rounded-3xl p-6 sm:p-8 lg:p-10 border border-slate-200/90 shadow-sm">
                 <div class="relative border-l-2 border-emeraldmed-200 ml-3 sm:ml-5 space-y-8 py-2">
-                    <?php foreach ($educations as $edu): ?>
-                        <?php if ($edu['highlight']): ?>
-                            <div class="relative pl-7 sm:pl-9 group">
-                                <span class="absolute -left-[11px] top-1 w-5 h-5 rounded-full bg-tealmed-700 border-4 border-emeraldmed-50 shadow-sm group-hover:scale-110 transition-transform"></span>
-                                <div class="p-5 rounded-2xl bg-emeraldmed-50/70 border border-emeraldmed-200/80 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
-                                    <div>
-                                        <div class="inline-flex items-center gap-2 font-mono text-xs font-bold text-tealmed-700 bg-white px-3 py-1 rounded-full border border-emeraldmed-200 mb-2">
-                                            <i data-lucide="graduation-cap" class="w-3.5 h-3.5"></i>
-                                            <span><?= htmlspecialchars($edu['period']) ?></span>
-                                        </div>
-                                        <h3 class="font-display font-bold text-slate-900 text-lg sm:text-xl"><?= htmlspecialchars($edu['institution']) ?></h3>
-                                        <p class="text-sm sm:text-base font-semibold text-tealmed-700 mt-0.5"><?= htmlspecialchars($edu['major']) ?></p>
-                                    </div>
-                                    <?php if (!empty($edu['level'])): ?>
-                                        <span class="self-start sm:self-center px-3.5 py-1.5 rounded-xl bg-tealmed-700 text-white font-mono text-xs font-semibold">
-                                            <?= htmlspecialchars($edu['level']) ?>
-                                        </span>
-                                    <?php endif; ?>
+                    <div class="relative pl-7 sm:pl-9 group">
+                        <span class="absolute -left-[11px] top-1 w-5 h-5 rounded-full bg-tealmed-700 border-4 border-emeraldmed-50 shadow-sm group-hover:scale-110 transition-transform"></span>
+                        <div class="p-5 rounded-2xl bg-emeraldmed-50/70 border border-emeraldmed-200/80 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                            <div>
+                                <div class="inline-flex items-center gap-2 font-mono text-xs font-bold text-tealmed-700 bg-white px-3 py-1 rounded-full border border-emeraldmed-200 mb-2">
+                                    <i data-lucide="graduation-cap" class="w-3.5 h-3.5"></i>
+                                    <span>2022 – 2026</span>
                                 </div>
+                                <h3 class="font-display font-bold text-slate-900 text-lg sm:text-xl">Universitas Esa Unggul</h3>
+                                <p class="text-sm sm:text-base font-semibold text-tealmed-700 mt-0.5">Program Studi S1 Farmasi</p>
                             </div>
-                        <?php else: ?>
-                            <div class="relative pl-7 sm:pl-9 group">
-                                <span class="absolute -left-[11px] top-1.5 w-5 h-5 rounded-full <?= !empty($edu['level']) ? 'bg-cyanmed-600' : 'bg-slate-400' ?> border-4 border-white shadow-sm group-hover:scale-110 transition-transform"></span>
-                                <div class="p-5 rounded-2xl bg-slate-50/90 border border-slate-200/80 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
-                                    <div>
-                                        <span class="font-mono text-xs font-bold <?= !empty($edu['level']) ? 'text-cyanmed-700' : 'text-slate-500' ?> block mb-1"><?= htmlspecialchars($edu['period']) ?></span>
-                                        <h3 class="font-display font-bold text-slate-900 text-base sm:text-lg"><?= htmlspecialchars($edu['institution']) ?></h3>
-                                        <p class="text-sm text-slate-600 mt-0.5"><?= htmlspecialchars($edu['major']) ?></p>
-                                    </div>
-                                    <?php if (!empty($edu['level'])): ?>
-                                        <span class="self-start sm:self-center px-3 py-1 rounded-lg bg-white text-slate-600 border border-slate-200 font-mono text-xs">
-                                            <?= htmlspecialchars($edu['level']) ?>
-                                        </span>
-                                    <?php endif; ?>
-                                </div>
+                            <span class="self-start sm:self-center px-3.5 py-1.5 rounded-xl bg-tealmed-700 text-white font-mono text-xs font-semibold">
+                                Sarjana Farmasi
+                            </span>
+                        </div>
+                    </div>
+
+                    <div class="relative pl-7 sm:pl-9 group">
+                        <span class="absolute -left-[11px] top-1.5 w-5 h-5 rounded-full bg-cyanmed-600 border-4 border-white shadow-sm group-hover:scale-110 transition-transform"></span>
+                        <div class="p-5 rounded-2xl bg-slate-50/90 border border-slate-200/80 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                            <div>
+                                <span class="font-mono text-xs font-bold text-cyanmed-700 block mb-1">2019 – 2022</span>
+                                <h3 class="font-display font-bold text-slate-900 text-base sm:text-lg">SMA Negeri 6 Bekasi</h3>
+                                <p class="text-sm text-slate-600 mt-0.5">Jurusan Ilmu Pengetahuan Alam (IPA)</p>
                             </div>
-                        <?php endif; ?>
-                    <?php endforeach; ?>
+                            <span class="self-start sm:self-center px-3 py-1 rounded-lg bg-white text-slate-600 border border-slate-200 font-mono text-xs">
+                                Pendidikan Menengah Atas
+                            </span>
+                        </div>
+                    </div>
+
+                    <div class="relative pl-7 sm:pl-9 group">
+                        <span class="absolute -left-[11px] top-1.5 w-5 h-5 rounded-full bg-slate-400 border-4 border-white shadow-sm group-hover:scale-110 transition-transform"></span>
+                        <div class="p-5 rounded-2xl bg-slate-50/90 border border-slate-200/80 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                            <div>
+                                <span class="font-mono text-xs font-bold text-slate-500 block mb-1">2016 – 2019</span>
+                                <h3 class="font-display font-bold text-slate-900 text-base sm:text-lg">SMP Negeri 9 Bekasi</h3>
+                                <p class="text-sm text-slate-600 mt-0.5">Pendidikan Menengah Pertama</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="relative pl-7 sm:pl-9 group">
+                        <span class="absolute -left-[11px] top-1.5 w-5 h-5 rounded-full bg-slate-400 border-4 border-white shadow-sm group-hover:scale-110 transition-transform"></span>
+                        <div class="p-5 rounded-2xl bg-slate-50/90 border border-slate-200/80 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                            <div>
+                                <span class="font-mono text-xs font-bold text-slate-500 block mb-1">2010 – 2016</span>
+                                <h3 class="font-display font-bold text-slate-900 text-base sm:text-lg">SD Negeri Jatiasih X</h3>
+                                <p class="text-sm text-slate-600 mt-0.5">Pendidikan Dasar</p>
+                            </div>
+                        </div>
+                    </div>
                 </div>
             </div>
         </section>
@@ -1530,43 +535,187 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
                 <!-- Tab Filter Interaktif -->
                 <div class="flex flex-wrap items-center gap-2 no-print" role="tablist">
                     <button type="button" onclick="filterSkills('all')" data-filter="all" class="skill-tab active px-4 py-2 rounded-full font-mono text-xs font-bold bg-tealmed-700 text-white shadow-md shadow-tealmed-700/20 transition-all cursor-pointer">
-                        Semua (<?= count($skills) ?>)
+                        Semua (13)
                     </button>
                     <button type="button" onclick="filterSkills('hard')" data-filter="hard" class="skill-tab px-4 py-2 rounded-full font-mono text-xs font-semibold bg-white text-slate-600 border border-slate-200 hover:border-tealmed-600 hover:text-tealmed-700 transition-all cursor-pointer">
-                        Hard Skills Farmasi (<?= $hard_count ?>)
+                        Hard Skills Farmasi (8)
                     </button>
                     <button type="button" onclick="filterSkills('soft')" data-filter="soft" class="skill-tab px-4 py-2 rounded-full font-mono text-xs font-semibold bg-white text-slate-600 border border-slate-200 hover:border-tealmed-600 hover:text-tealmed-700 transition-all cursor-pointer">
-                        Soft Skills (<?= $soft_count ?>)
+                        Soft Skills (5)
                     </button>
                 </div>
             </div>
 
             <!-- Grid Kartu Kemampuan -->
             <div id="skills-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
-                <?php foreach ($skills as $skill): 
-                    $isHard = ($skill['category'] === 'hard');
-                    $hoverBorder = $isHard ? 'hover:border-tealmed-600/50' : 'hover:border-cyanmed-600/50';
-                    $iconBox = $isHard 
-                        ? 'bg-emeraldmed-50 text-tealmed-700 group-hover:bg-tealmed-700 group-hover:text-white' 
-                        : 'bg-cyan-50 text-cyanmed-600 group-hover:bg-cyanmed-600 group-hover:text-white';
-                    $badgeStyle = $isHard 
-                        ? 'bg-emeraldmed-50 text-tealmed-700 border-emeraldmed-200' 
-                        : 'bg-cyan-50 text-cyanmed-600 border-cyan-200';
-                    $badgeLabel = $isHard ? 'Hard Skill' : 'Soft Skill';
-                ?>
-                    <div class="skill-card group bg-white p-5 rounded-2xl border border-slate-200/90 <?= $hoverBorder ?> shadow-sm hover:shadow-md transition-all" data-category="<?= $skill['category'] ?>">
-                        <div class="flex items-center justify-between mb-3">
-                            <div class="w-10 h-10 rounded-xl <?= $iconBox ?> flex items-center justify-center transition-colors">
-                                <i data-lucide="<?= htmlspecialchars($skill['icon']) ?>" class="w-5 h-5"></i>
-                            </div>
-                            <span class="font-mono text-[11px] font-bold uppercase tracking-wider px-2.5 py-1 rounded-md border <?= $badgeStyle ?>">
-                                <?= $badgeLabel ?>
-                            </span>
+                <div class="skill-card group bg-white p-5 rounded-2xl border border-slate-200/90 hover:border-tealmed-600/50 shadow-sm hover:shadow-md transition-all" data-category="hard">
+                    <div class="flex items-center justify-between mb-3">
+                        <div class="w-10 h-10 rounded-xl bg-emeraldmed-50 text-tealmed-700 group-hover:bg-tealmed-700 group-hover:text-white flex items-center justify-center transition-colors">
+                            <i data-lucide="pipette" class="w-5 h-5"></i>
                         </div>
-                        <h3 class="font-display font-bold text-slate-900 text-base mb-1"><?= htmlspecialchars($skill['title']) ?></h3>
-                        <p class="text-xs text-slate-600 leading-relaxed"><?= htmlspecialchars($skill['desc']) ?></p>
+                        <span class="font-mono text-[11px] font-bold uppercase tracking-wider px-2.5 py-1 rounded-md border bg-emeraldmed-50 text-tealmed-700 border-emeraldmed-200">
+                            Hard Skill
+                        </span>
                     </div>
-                <?php endforeach; ?>
+                    <h3 class="font-display font-bold text-slate-900 text-base mb-1">Dispensing dan Peracikan Obat</h3>
+                    <p class="text-xs text-slate-600 leading-relaxed">Penghitungan dosis akurat, pencampuran, dan pengemasan sediaan racikan sesuai resep dokter.</p>
+                </div>
+
+                <div class="skill-card group bg-white p-5 rounded-2xl border border-slate-200/90 hover:border-tealmed-600/50 shadow-sm hover:shadow-md transition-all" data-category="hard">
+                    <div class="flex items-center justify-between mb-3">
+                        <div class="w-10 h-10 rounded-xl bg-emeraldmed-50 text-tealmed-700 group-hover:bg-tealmed-700 group-hover:text-white flex items-center justify-center transition-colors">
+                            <i data-lucide="flask-conical" class="w-5 h-5"></i>
+                        </div>
+                        <span class="font-mono text-[11px] font-bold uppercase tracking-wider px-2.5 py-1 rounded-md border bg-emeraldmed-50 text-tealmed-700 border-emeraldmed-200">
+                            Hard Skill
+                        </span>
+                    </div>
+                    <h3 class="font-display font-bold text-slate-900 text-base mb-1">Formulasi & Evaluasi Sediaan Farmasi</h3>
+                    <p class="text-xs text-slate-600 leading-relaxed">Pembuatan sediaan salep, pasta, krim, gel, suspensi, emulsi, parfum serta uji mutu fisik sediaan.</p>
+                </div>
+
+                <div class="skill-card group bg-white p-5 rounded-2xl border border-slate-200/90 hover:border-tealmed-600/50 shadow-sm hover:shadow-md transition-all" data-category="hard">
+                    <div class="flex items-center justify-between mb-3">
+                        <div class="w-10 h-10 rounded-xl bg-emeraldmed-50 text-tealmed-700 group-hover:bg-tealmed-700 group-hover:text-white flex items-center justify-center transition-colors">
+                            <i data-lucide="pills" class="w-5 h-5"></i>
+                        </div>
+                        <span class="font-mono text-[11px] font-bold uppercase tracking-wider px-2.5 py-1 rounded-md border bg-emeraldmed-50 text-tealmed-700 border-emeraldmed-200">
+                            Hard Skill
+                        </span>
+                    </div>
+                    <h3 class="font-display font-bold text-slate-900 text-base mb-1">Penyiapan Obat</h3>
+                    <p class="text-xs text-slate-600 leading-relaxed">Pengambilan, pengecekan etiket, dan penyiapan sediaan farmasi sesuai kebutuhan pelayanan.</p>
+                </div>
+
+                <div class="skill-card group bg-white p-5 rounded-2xl border border-slate-200/90 hover:border-tealmed-600/50 shadow-sm hover:shadow-md transition-all" data-category="hard">
+                    <div class="flex items-center justify-between mb-3">
+                        <div class="w-10 h-10 rounded-xl bg-emeraldmed-50 text-tealmed-700 group-hover:bg-tealmed-700 group-hover:text-white flex items-center justify-center transition-colors">
+                            <i data-lucide="boxes" class="w-5 h-5"></i>
+                        </div>
+                        <span class="font-mono text-[11px] font-bold uppercase tracking-wider px-2.5 py-1 rounded-md border bg-emeraldmed-50 text-tealmed-700 border-emeraldmed-200">
+                            Hard Skill
+                        </span>
+                    </div>
+                    <h3 class="font-display font-bold text-slate-900 text-base mb-1">Pengelolaan Persediaan Obat</h3>
+                    <p class="text-xs text-slate-600 leading-relaxed">Pemantauan ketersediaan obat, masa kedaluwarsa (FEFO/FIFO), dan kontrol mutu perbekalan.</p>
+                </div>
+
+                <div class="skill-card group bg-white p-5 rounded-2xl border border-slate-200/90 hover:border-tealmed-600/50 shadow-sm hover:shadow-md transition-all" data-category="hard">
+                    <div class="flex items-center justify-between mb-3">
+                        <div class="w-10 h-10 rounded-xl bg-emeraldmed-50 text-tealmed-700 group-hover:bg-tealmed-700 group-hover:text-white flex items-center justify-center transition-colors">
+                            <i data-lucide="archive" class="w-5 h-5"></i>
+                        </div>
+                        <span class="font-mono text-[11px] font-bold uppercase tracking-wider px-2.5 py-1 rounded-md border bg-emeraldmed-50 text-tealmed-700 border-emeraldmed-200">
+                            Hard Skill
+                        </span>
+                    </div>
+                    <h3 class="font-display font-bold text-slate-900 text-base mb-1">Penataan dan Penyimpanan Obat</h3>
+                    <p class="text-xs text-slate-600 leading-relaxed">Klasifikasi berdasarkan bentuk sediaan, alfabetis, stabilitas suhu, dan pelabelan LASA/High Alert.</p>
+                </div>
+
+                <div class="skill-card group bg-white p-5 rounded-2xl border border-slate-200/90 hover:border-tealmed-600/50 shadow-sm hover:shadow-md transition-all" data-category="hard">
+                    <div class="flex items-center justify-between mb-3">
+                        <div class="w-10 h-10 rounded-xl bg-emeraldmed-50 text-tealmed-700 group-hover:bg-tealmed-700 group-hover:text-white flex items-center justify-center transition-colors">
+                            <i data-lucide="heart-pulse" class="w-5 h-5"></i>
+                        </div>
+                        <span class="font-mono text-[11px] font-bold uppercase tracking-wider px-2.5 py-1 rounded-md border bg-emeraldmed-50 text-tealmed-700 border-emeraldmed-200">
+                            Hard Skill
+                        </span>
+                    </div>
+                    <h3 class="font-display font-bold text-slate-900 text-base mb-1">Pelayanan Kefarmasian</h3>
+                    <p class="text-xs text-slate-600 leading-relaxed">Pelaksanaan pelayanan obat di rumah sakit yang berorientasi pada keselamatan pasien (Patient Safety).</p>
+                </div>
+
+                <div class="skill-card group bg-white p-5 rounded-2xl border border-slate-200/90 hover:border-tealmed-600/50 shadow-sm hover:shadow-md transition-all" data-category="hard">
+                    <div class="flex items-center justify-between mb-3">
+                        <div class="w-10 h-10 rounded-xl bg-emeraldmed-50 text-tealmed-700 group-hover:bg-tealmed-700 group-hover:text-white flex items-center justify-center transition-colors">
+                            <i data-lucide="clipboard-list" class="w-5 h-5"></i>
+                        </div>
+                        <span class="font-mono text-[11px] font-bold uppercase tracking-wider px-2.5 py-1 rounded-md border bg-emeraldmed-50 text-tealmed-700 border-emeraldmed-200">
+                            Hard Skill
+                        </span>
+                    </div>
+                    <h3 class="font-display font-bold text-slate-900 text-base mb-1">Pencatatan dan Pengelolaan Stok Obat</h3>
+                    <p class="text-xs text-slate-600 leading-relaxed">Dokumentasi kartu stok, mutasi barang masuk/keluar, dan pelaporan logistik farmasi.</p>
+                </div>
+
+                <div class="skill-card group bg-white p-5 rounded-2xl border border-slate-200/90 hover:border-tealmed-600/50 shadow-sm hover:shadow-md transition-all" data-category="hard">
+                    <div class="flex items-center justify-between mb-3">
+                        <div class="w-10 h-10 rounded-xl bg-emeraldmed-50 text-tealmed-700 group-hover:bg-tealmed-700 group-hover:text-white flex items-center justify-center transition-colors">
+                            <i data-lucide="file-spreadsheet" class="w-5 h-5"></i>
+                        </div>
+                        <span class="font-mono text-[11px] font-bold uppercase tracking-wider px-2.5 py-1 rounded-md border bg-emeraldmed-50 text-tealmed-700 border-emeraldmed-200">
+                            Hard Skill
+                        </span>
+                    </div>
+                    <h3 class="font-display font-bold text-slate-900 text-base mb-1">Microsoft Office</h3>
+                    <p class="text-xs text-slate-600 leading-relaxed">Pengolahan data inventaris obat (Excel), penyusunan laporan (Word), dan presentasi (PowerPoint).</p>
+                </div>
+
+                <div class="skill-card group bg-white p-5 rounded-2xl border border-slate-200/90 hover:border-cyanmed-600/50 shadow-sm hover:shadow-md transition-all" data-category="soft">
+                    <div class="flex items-center justify-between mb-3">
+                        <div class="w-10 h-10 rounded-xl bg-cyan-50 text-cyanmed-600 group-hover:bg-cyanmed-600 group-hover:text-white flex items-center justify-center transition-colors">
+                            <i data-lucide="messages-square" class="w-5 h-5"></i>
+                        </div>
+                        <span class="font-mono text-[11px] font-bold uppercase tracking-wider px-2.5 py-1 rounded-md border bg-cyan-50 text-cyanmed-600 border-cyan-200">
+                            Soft Skill
+                        </span>
+                    </div>
+                    <h3 class="font-display font-bold text-slate-900 text-base mb-1">Komunikasi Efektif</h3>
+                    <p class="text-xs text-slate-600 leading-relaxed">Menyampaikan informasi secara jelas, empatik, dan profesional kepada rekan sejawat maupun pasien.</p>
+                </div>
+
+                <div class="skill-card group bg-white p-5 rounded-2xl border border-slate-200/90 hover:border-cyanmed-600/50 shadow-sm hover:shadow-md transition-all" data-category="soft">
+                    <div class="flex items-center justify-between mb-3">
+                        <div class="w-10 h-10 rounded-xl bg-cyan-50 text-cyanmed-600 group-hover:bg-cyanmed-600 group-hover:text-white flex items-center justify-center transition-colors">
+                            <i data-lucide="clock" class="w-5 h-5"></i>
+                        </div>
+                        <span class="font-mono text-[11px] font-bold uppercase tracking-wider px-2.5 py-1 rounded-md border bg-cyan-50 text-cyanmed-600 border-cyan-200">
+                            Soft Skill
+                        </span>
+                    </div>
+                    <h3 class="font-display font-bold text-slate-900 text-base mb-1">Manajemen Waktu</h3>
+                    <p class="text-xs text-slate-600 leading-relaxed">Mampu memprioritaskan tugas pelayanan resep dan administrasi secara efisien dan tepat waktu.</p>
+                </div>
+
+                <div class="skill-card group bg-white p-5 rounded-2xl border border-slate-200/90 hover:border-cyanmed-600/50 shadow-sm hover:shadow-md transition-all" data-category="soft">
+                    <div class="flex items-center justify-between mb-3">
+                        <div class="w-10 h-10 rounded-xl bg-cyan-50 text-cyanmed-600 group-hover:bg-cyanmed-600 group-hover:text-white flex items-center justify-center transition-colors">
+                            <i data-lucide="users-round" class="w-5 h-5"></i>
+                        </div>
+                        <span class="font-mono text-[11px] font-bold uppercase tracking-wider px-2.5 py-1 rounded-md border bg-cyan-50 text-cyanmed-600 border-cyan-200">
+                            Soft Skill
+                        </span>
+                    </div>
+                    <h3 class="font-display font-bold text-slate-900 text-base mb-1">Kerja Sama Tim & Individu</h3>
+                    <p class="text-xs text-slate-600 leading-relaxed">Mampu bekerja dalam tim instalasi farmasi maupun individu dengan baik dan konsisten.</p>
+                </div>
+
+                <div class="skill-card group bg-white p-5 rounded-2xl border border-slate-200/90 hover:border-cyanmed-600/50 shadow-sm hover:shadow-md transition-all" data-category="soft">
+                    <div class="flex items-center justify-between mb-3">
+                        <div class="w-10 h-10 rounded-xl bg-cyan-50 text-cyanmed-600 group-hover:bg-cyanmed-600 group-hover:text-white flex items-center justify-center transition-colors">
+                            <i data-lucide="badge-check" class="w-5 h-5"></i>
+                        </div>
+                        <span class="font-mono text-[11px] font-bold uppercase tracking-wider px-2.5 py-1 rounded-md border bg-cyan-50 text-cyanmed-600 border-cyan-200">
+                            Soft Skill
+                        </span>
+                    </div>
+                    <h3 class="font-display font-bold text-slate-900 text-base mb-1">Tanggung Jawab</h3>
+                    <p class="text-xs text-slate-600 leading-relaxed">Menjunjung tinggi etika profesi farmasi, integritas kerja, dan ketelitian dalam setiap tindakan.</p>
+                </div>
+
+                <div class="skill-card group bg-white p-5 rounded-2xl border border-slate-200/90 hover:border-cyanmed-600/50 shadow-sm hover:shadow-md transition-all" data-category="soft">
+                    <div class="flex items-center justify-between mb-3">
+                        <div class="w-10 h-10 rounded-xl bg-cyan-50 text-cyanmed-600 group-hover:bg-cyanmed-600 group-hover:text-white flex items-center justify-center transition-colors">
+                            <i data-lucide="refresh-cw" class="w-5 h-5"></i>
+                        </div>
+                        <span class="font-mono text-[11px] font-bold uppercase tracking-wider px-2.5 py-1 rounded-md border bg-cyan-50 text-cyanmed-600 border-cyan-200">
+                            Soft Skill
+                        </span>
+                    </div>
+                    <h3 class="font-display font-bold text-slate-900 text-base mb-1">Adaptif dan Fleksibilitas</h3>
+                    <p class="text-xs text-slate-600 leading-relaxed">Cepat beradaptasi dengan alur sistem pelayanan rumah sakit maupun dinamika beban kerja.</p>
+                </div>
             </div>
         </section>
 
@@ -1590,11 +739,11 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
                         </p>
 
                         <div class="flex flex-wrap gap-3 no-print">
-                            <a href="https://wa.me/<?= $profile['whatsapp'] ?>?text=Halo%20Selviana%20Aprilia,%20kami%20dari%20tim%20rekrutmen%20ingin%20menghubungi%20Anda." target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-white hover:bg-emeraldmed-50 text-emeraldmed-900 text-sm font-bold shadow-lg transition-all">
+                            <a href="https://wa.me/628175240424?text=Halo%20Selviana%20Aprilia,%20kami%20dari%20tim%20rekrutmen%20ingin%20menghubungi%20Anda." target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-white hover:bg-emeraldmed-50 text-emeraldmed-900 text-sm font-bold shadow-lg transition-all">
                                 <i data-lucide="message-circle" class="w-4 h-4 text-emeraldmed-600 stroke-[2.3]"></i>
                                 <span>Chat WhatsApp Sekarang</span>
                             </a>
-                            <a href="mailto:<?= htmlspecialchars($profile['email']) ?>" class="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-white/15 hover:bg-white/25 text-white border border-white/30 text-sm font-semibold transition-all">
+                            <a href="mailto:selvianaaprilia04@gmail.com" class="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-white/15 hover:bg-white/25 text-white border border-white/30 text-sm font-semibold transition-all">
                                 <i data-lucide="mail" class="w-4 h-4 text-cyanmed-400"></i>
                                 <span>Kirim Email Langsung</span>
                             </a>
@@ -1610,10 +759,10 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
                                 </div>
                                 <div>
                                     <p class="text-xs text-emeraldmed-100/80">Telepon / WhatsApp</p>
-                                    <p class="font-bold text-white text-sm sm:text-base"><?= htmlspecialchars($profile['phone']) ?></p>
+                                    <p class="font-bold text-white text-sm sm:text-base">0817-5240-424</p>
                                 </div>
                             </div>
-                            <button onclick="copyText('<?= $profile['phone'] ?>', 'Nomor telepon')" class="px-2.5 py-1.5 rounded-lg bg-white/15 hover:bg-white/25 text-white text-xs font-medium transition-colors no-print cursor-pointer">
+                            <button onclick="copyText('0817-5240-424', 'Nomor telepon')" class="px-2.5 py-1.5 rounded-lg bg-white/15 hover:bg-white/25 text-white text-xs font-medium transition-colors no-print cursor-pointer">
                                 Salin
                             </button>
                         </div>
@@ -1625,10 +774,10 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
                                 </div>
                                 <div class="min-w-0">
                                     <p class="text-xs text-emeraldmed-100/80">Alamat Email</p>
-                                    <p class="font-bold text-white text-sm sm:text-base truncate"><?= htmlspecialchars($profile['email']) ?></p>
+                                    <p class="font-bold text-white text-sm sm:text-base truncate">selvianaaprilia04@gmail.com</p>
                                 </div>
                             </div>
-                            <button onclick="copyText('<?= $profile['email'] ?>', 'Alamat email')" class="px-2.5 py-1.5 rounded-lg bg-white/15 hover:bg-white/25 text-white text-xs font-medium transition-colors flex-shrink-0 no-print cursor-pointer">
+                            <button onclick="copyText('selvianaaprilia04@gmail.com', 'Alamat email')" class="px-2.5 py-1.5 rounded-lg bg-white/15 hover:bg-white/25 text-white text-xs font-medium transition-colors flex-shrink-0 no-print cursor-pointer">
                                 Salin
                             </button>
                         </div>
@@ -1640,7 +789,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
                             <div>
                                 <p class="text-xs text-emeraldmed-100/80">Alamat Lengkap</p>
                                 <p class="font-medium text-xs sm:text-sm leading-relaxed text-white">
-                                    <?= htmlspecialchars($profile['address']) ?>
+                                    Jl. Yudhistira Raya, Kelurahan Jatiasih, Kecamatan Jatiasih, Kota Bekasi, Jawa Barat 17423
                                 </p>
                             </div>
                         </div>
@@ -1648,43 +797,39 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
                 </div>
             </div>
 
-            <!-- Form Kirim Pesan / Undangan Wawancara -->
+            <!-- Form Kirim Pesan / Undangan Wawancara (Client-Side JavaScript) -->
             <div class="bg-white rounded-3xl p-6 sm:p-8 lg:p-10 border border-slate-200/90 shadow-sm no-print">
                 <div class="max-w-2xl">
                     <span class="font-mono text-xs font-bold tracking-widest uppercase text-tealmed-700 block mb-1.5">FORMULIR PESAN CEPAT</span>
                     <h3 class="font-display text-xl sm:text-2xl font-extrabold text-slate-900 mb-2">Kirim Undangan Wawancara atau Pertanyaan</h3>
                     <p class="text-sm text-slate-600 mb-6">Isi formulir di bawah ini untuk langsung meneruskan pesan ke WhatsApp Selviana Aprilia.</p>
 
-                    <?php if ($form_submitted): 
-                        $wa_text = rawurlencode("Halo Selviana Aprilia,\nSaya {$sender_name}" . ($sender_inst ? " dari {$sender_inst}" : "") . ".\n\n{$sender_msg}");
-                    ?>
-                        <div class="p-5 rounded-2xl bg-emeraldmed-50 border border-emeraldmed-200 text-emeraldmed-900 mb-6">
-                            <div class="flex items-center gap-2.5 font-bold mb-1">
-                                <i data-lucide="check-circle-2" class="w-5 h-5 text-tealmed-700"></i>
-                                <span>Pesan Siap Dikirim!</span>
-                            </div>
-                            <p class="text-sm text-slate-700 mb-4">Terima kasih <strong><?= htmlspecialchars($sender_name) ?></strong>. Klik tombol di bawah untuk meneruskan pesan Anda secara instan via WhatsApp:</p>
-                            <a href="https://wa.me/<?= $profile['whatsapp'] ?>?text=<?= $wa_text ?>" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-tealmed-700 hover:bg-emeraldmed-800 text-white text-sm font-bold shadow-md transition-all">
-                                <i data-lucide="send" class="w-4 h-4"></i>
-                                <span>Teruskan ke WhatsApp Sekarang</span>
-                            </a>
+                    <div id="wa-success-box" class="hidden p-5 rounded-2xl bg-emeraldmed-50 border border-emeraldmed-200 text-emeraldmed-900 mb-6">
+                        <div class="flex items-center gap-2.5 font-bold mb-1">
+                            <i data-lucide="check-circle-2" class="w-5 h-5 text-tealmed-700"></i>
+                            <span>Pesan Siap Dikirim!</span>
                         </div>
-                    <?php endif; ?>
+                        <p class="text-sm text-slate-700 mb-4">Terima kasih <strong id="wa-sender-display"></strong>. Klik tombol di bawah untuk meneruskan pesan Anda secara instan via WhatsApp:</p>
+                        <a id="wa-direct-link" href="#" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-tealmed-700 hover:bg-emeraldmed-800 text-white text-sm font-bold shadow-md transition-all">
+                            <i data-lucide="send" class="w-4 h-4"></i>
+                            <span>Teruskan ke WhatsApp Sekarang</span>
+                        </a>
+                    </div>
 
-                    <form method="POST" action="#kontak" class="space-y-4">
+                    <form id="contact-wa-form" onsubmit="handleContactSubmit(event)" class="space-y-4">
                         <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
                             <div>
                                 <label for="nama" class="block text-xs font-bold text-slate-700 mb-1.5">Nama Lengkap / HRD *</label>
-                                <input type="text" id="nama" name="nama" required placeholder="Contoh: Ibu Rina (HRD RS)" value="<?= htmlspecialchars($sender_name) ?>" class="w-full px-4 py-2.5 rounded-xl border border-slate-300 focus:border-tealmed-600 focus:ring-2 focus:ring-tealmed-600/20 outline-none text-sm">
+                                <input type="text" id="nama" name="nama" required placeholder="Contoh: Ibu Rina (HRD RS)" class="w-full px-4 py-2.5 rounded-xl border border-slate-300 focus:border-tealmed-600 focus:ring-2 focus:ring-tealmed-600/20 outline-none text-sm">
                             </div>
                             <div>
                                 <label for="instansi" class="block text-xs font-bold text-slate-700 mb-1.5">Nama Rumah Sakit / Instansi</label>
-                                <input type="text" id="instansi" name="instansi" placeholder="Contoh: RSUD / Klinik / Apotek" value="<?= htmlspecialchars($sender_inst) ?>" class="w-full px-4 py-2.5 rounded-xl border border-slate-300 focus:border-tealmed-600 focus:ring-2 focus:ring-tealmed-600/20 outline-none text-sm">
+                                <input type="text" id="instansi" name="instansi" placeholder="Contoh: RSUD / Klinik / Apotek" class="w-full px-4 py-2.5 rounded-xl border border-slate-300 focus:border-tealmed-600 focus:ring-2 focus:ring-tealmed-600/20 outline-none text-sm">
                             </div>
                         </div>
                         <div>
                             <label for="pesan" class="block text-xs font-bold text-slate-700 mb-1.5">Isi Pesan / Jadwal Wawancara *</label>
-                            <textarea id="pesan" name="pesan" rows="4" required placeholder="Tuliskan informasi lowongan, jadwal wawancara, atau pertanyaan Anda..." class="w-full px-4 py-2.5 rounded-xl border border-slate-300 focus:border-tealmed-600 focus:ring-2 focus:ring-tealmed-600/20 outline-none text-sm"><?= htmlspecialchars($sender_msg) ?></textarea>
+                            <textarea id="pesan" name="pesan" rows="4" required placeholder="Tuliskan informasi lowongan, jadwal wawancara, atau pertanyaan Anda..." class="w-full px-4 py-2.5 rounded-xl border border-slate-300 focus:border-tealmed-600 focus:ring-2 focus:ring-tealmed-600/20 outline-none text-sm"></textarea>
                         </div>
                         <button type="submit" class="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-tealmed-700 hover:bg-emeraldmed-800 text-white text-sm font-bold shadow-md shadow-tealmed-700/20 transition-all cursor-pointer">
                             <i data-lucide="send" class="w-4 h-4"></i>
@@ -1706,11 +851,11 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
                 <div class="w-7 h-7 rounded-lg bg-tealmed-700 text-white flex items-center justify-center">
                     <i data-lucide="pill" class="w-4 h-4"></i>
                 </div>
-                <span class="font-display font-bold text-slate-900 text-sm"><?= htmlspecialchars($profile['name']) ?></span>
+                <span class="font-display font-bold text-slate-900 text-sm">Selviana Aprilia</span>
                 <span class="text-slate-500 text-xs">• S1 Farmasi Universitas Esa Unggul</span>
             </div>
             <p class="text-xs text-slate-500 text-center sm:text-right">
-                &copy; <span id="current-year"><?= date('Y') ?></span> Portofolio Pelayanan Kefarmasian.
+                &copy; <span id="current-year">2026</span> Portofolio Pelayanan Kefarmasian.
             </p>
         </div>
     </footer>
@@ -1797,8 +942,952 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     <!-- JAVASCRIPT INTERAKTIF                                                 -->
     <!-- ===================================================================== -->
     <script>
-        const rawExperiences = <?= json_encode($experiences, JSON_UNESCAPED_UNICODE) ?>;
-        const rawCertificates = <?= json_encode($certificates, JSON_UNESCAPED_UNICODE) ?>;
+        const rawExperiences = [
+            {
+                id: 1,
+                category: 'pelayanan',
+                badge: 'Pelayanan RS • PKL RSUD Cengkareng',
+                institution: 'PKL RSUD Cengkareng — Instalasi Farmasi',
+                title: 'Pelayanan & Dispensing Obat RSUD Cengkareng',
+                shortDesc: 'Membantu menyiapkan dan mengambil obat sesuai kebutuhan pelayanan resep rumah sakit berdasarkan instruksi tenaga kefarmasian.',
+                tags: ['Dispensing Obat', 'Pelayanan Resep', 'Ketepatan Dosis', 'SOP Rumah Sakit'],
+                tasks: [
+                    'Membantu menyiapkan dan mengambil sediaan obat sesuai resep dokter dan kebutuhan pelayanan pasien rumah sakit.',
+                    'Melakukan pengecekan ulang kesesuaian nama obat, kekuatan sediaan, dan jumlah sebelum penyerahan.',
+                    'Melaksanakan kegiatan pelayanan kefarmasian sesuai arahan apoteker dan tenaga teknis kefarmasian.'
+                ],
+                images: [
+                    'assets/pkl/1.jpeg',
+                    'assets/pkl/2.jpeg',
+                    'assets/pkl/3.jpeg'
+                ],
+                svg_configs: [
+                    { label: '1/3 • PELAYANAN & DISPENSING OBAT', c1: '#065f46', c2: '#0d9488', type: 'capsules' },
+                    { label: '2/3 • VERIFIKASI RESEP & ETIKET', c1: '#047857', c2: '#06b6d4', type: 'seminar' },
+                    { label: '3/3 • DEPO FARMASI RAWAT JALAN', c1: '#0f766e', c2: '#10b981', type: 'storage' }
+                ]
+            },
+            {
+                id: 2,
+                category: 'praktikum',
+                badge: 'Praktikum Formulasi • Kosmetika',
+                institution: 'Laboratorium Teknologi Sediaan Farmasi — Universitas Esa Unggul',
+                title: 'Praktikum Pembuatan Sediaan Parfum',
+                shortDesc: 'Melaksanakan formulasi sediaan parfum meliputi pencampuran bibit parfum dengan pelarut etanol, proses maserasi, penyaringan, hingga evaluasi mutu fisik.',
+                tags: ['Sediaan Parfum', 'Maserasi', 'Evaluasi Organoleptik', 'Stabilitas Fisik'],
+                tasks: [
+                    'Menyiapkan alat dan bahan yang diperlukan sesuai formula.',
+                    'Menimbang dan mengukur bahan sesuai konsentrasi yang telah ditentukan.',
+                    'Mencampurkan bibit parfum dengan etanol sebagai pelarut.',
+                    'Mengaduk campuran hingga homogen.',
+                    'Mendiamkan sediaan dalam wadah tertutup melalui proses maserasi.',
+                    'Menyaring sediaan untuk memisahkan partikel atau endapan.',
+                    'Memasukkan sediaan parfum ke dalam botol dan melakukan pengemasan.',
+                    'Melakukan evaluasi sediaan meliputi organoleptik, homogenitas, kejernihan, dan stabilitas fisik.'
+                ],
+                images: [
+                    'assets/parfurm/1.jpeg',
+                    'assets/parfurm/2.jpeg',
+                    'assets/parfurm/3.jpeg'
+                ],
+                svg_configs: [
+                    { label: '1/2 • FORMULASI & MASERASI PARFUM', c1: '#0e7490', c2: '#14b8a6', type: 'compounding' },
+                    { label: '2/2 • EVALUASI KEJERNIHAN & STABILITAS', c1: '#065f46', c2: '#06b6d4', type: 'seminar' }
+                ]
+            },
+            {
+                id: 3,
+                category: 'praktikum',
+                badge: 'Praktikum Formulasi • Semisolid',
+                institution: 'Laboratorium Teknologi Sediaan Farmasi — Universitas Esa Unggul',
+                title: 'Praktikum Formulasi Sediaan Salep',
+                shortDesc: 'Melaksanakan pembuatan sediaan salep mulai dari penghalusan bahan aktif, penyiapan basis salep, homogenisasi, hingga uji daya sebar dan daya lekat.',
+                tags: ['Sediaan Salep', 'Basis Salep', 'Daya Sebar & Lekat', 'Semisolid'],
+                tasks: [
+                    'Menyiapkan alat dan bahan sesuai formula yang telah ditentukan.',
+                    'Menimbang seluruh bahan menggunakan timbangan sesuai jumlah yang dibutuhkan.',
+                    'Menghaluskan bahan aktif hingga diperoleh serbuk dengan ukuran partikel yang sesuai.',
+                    'Menyiapkan basis salep sesuai karakteristik bahan yang digunakan.',
+                    'Mencampurkan bahan aktif dengan basis salep secara bertahap.',
+                    'Mengaduk dan menghomogenkan campuran hingga terbentuk massa salep yang merata.',
+                    'Memasukkan sediaan ke dalam pot salep yang telah disiapkan.',
+                    'Melakukan evaluasi sediaan meliputi organoleptik, homogenitas, daya sebar, daya lekat, dan pH apabila diperlukan.'
+                ],
+                images: [
+                    'assets/salep/1.jpeg',
+                    'assets/salep/2.jpeg',
+                    'assets/salep/3.jpeg'
+                ],
+                svg_configs: [
+                    { label: '1/2 • PERACIKAN & HOMOGENISASI SALEP', c1: '#047857', c2: '#0d9488', type: 'compounding' },
+                    { label: '2/2 • UJI DAYA SEBAR & DAYA LEKAT', c1: '#0f766e', c2: '#10b981', type: 'capsules' }
+                ]
+            },
+            {
+                id: 4,
+                category: 'praktikum',
+                badge: 'Praktikum Formulasi • Semisolid',
+                institution: 'Laboratorium Teknologi Sediaan Farmasi — Universitas Esa Unggul',
+                title: 'Praktikum Formulasi Sediaan Pasta',
+                shortDesc: 'Melaksanakan formulasi sediaan pasta berkadar serbuk padat tinggi meliputi pengayakan serbuk, pencampuran basis pasta, serta evaluasi konsistensi dan daya sebar.',
+                tags: ['Sediaan Pasta', 'Pengayakan Serbuk', 'Uji Konsistensi', 'Homogenitas'],
+                tasks: [
+                    'Menyiapkan alat dan bahan sesuai formula yang telah ditentukan.',
+                    'Menimbang masing-masing bahan sesuai perhitungan formula.',
+                    'Menghaluskan bahan padat hingga menjadi serbuk halus.',
+                    'Mengayak serbuk apabila diperlukan untuk memperoleh ukuran partikel yang lebih seragam.',
+                    'Mencampurkan bahan padat secara bertahap hingga merata.',
+                    'Menambahkan basis pasta sedikit demi sedikit sambil diaduk hingga terbentuk massa pasta yang homogen.',
+                    'Mengaduk kembali hingga diperoleh konsistensi pasta yang sesuai.',
+                    'Memasukkan sediaan ke dalam wadah yang bersih dan tertutup.',
+                    'Melakukan evaluasi sediaan meliputi organoleptik, homogenitas, konsistensi, daya sebar, dan pH apabila diperlukan.'
+                ],
+                images: [
+                    'assets/pasta/1.jpeg',
+                    'assets/pasta/2.jpeg',
+                    'assets/pasta/3.jpeg'
+                ],
+                svg_configs: [
+                    { label: '1/2 • FORMULASI & PENGAYAKAN SERBUK PASTA', c1: '#115e59', c2: '#06b6d4', type: 'compounding' },
+                    { label: '2/2 • EVALUASI KONSISTENSI & DAYA SEBAR', c1: '#064e3b', c2: '#14b8a6', type: 'storage' }
+                ]
+            },
+            {
+                id: 5,
+                category: 'praktikum',
+                badge: 'Praktikum Formulasi • Kosmetika Gel',
+                institution: 'Laboratorium Teknologi Sediaan Farmasi — Universitas Esa Unggul',
+                title: 'Praktikum Formulasi Sediaan Gel Sabun Wajah',
+                shortDesc: 'Mengembangkan gelling agent, mencampurkan surfaktan dan humektan secara bertahap, menyesuaikan pH, serta mengevaluasi viskositas dan tinggi busa.',
+                tags: ['Gel Sabun Wajah', 'Gelling Agent', 'Uji Viskositas', 'Tinggi Busa'],
+                tasks: [
+                    'Menyiapkan alat dan bahan sesuai formula yang telah ditentukan.',
+                    'Menimbang seluruh bahan sesuai dengan konsentrasi dalam formula.',
+                    'Mengembangkan bahan pembentuk gel (gelling agent) menggunakan pelarut sesuai prosedur hingga terbentuk basis gel.',
+                    'Melarutkan bahan-bahan yang mudah larut secara terpisah sesuai karakteristik masing-masing.',
+                    'Menambahkan surfaktan sebagai bahan pembersih ke dalam campuran secara bertahap sambil diaduk perlahan.',
+                    'Mencampurkan bahan tambahan lainnya sesuai formula, seperti humektan, pengawet, dan pewangi.',
+                    'Menambahkan basis gel ke dalam campuran, kemudian mengaduk hingga homogen.',
+                    'Melakukan penyesuaian pH sesuai rentang yang ditetapkan dalam formula.',
+                    'Mendiamkan sediaan hingga gelembung udara berkurang dan konsistensi gel terbentuk.',
+                    'Memasukkan sediaan ke dalam wadah yang bersih dan tertutup.',
+                    'Melakukan evaluasi sediaan meliputi organoleptik, homogenitas, pH, viskositas, daya sebar, dan tinggi busa.'
+                ],
+                images: [
+                    'assets/gel/1.jpeg',
+                    'assets/gel/2.jpeg',
+                    'assets/gel/3.jpeg'
+                ],
+                svg_configs: [
+                    { label: '1/2 • PENGEMBANGAN BASIS GEL & SURFAKTAN', c1: '#0891b2', c2: '#10b981', type: 'compounding' },
+                    { label: '2/2 • PENYESUAIAN PH & UJI TINGGI BUSA', c1: '#0f766e', c2: '#06b6d4', type: 'workshop' }
+                ]
+            },
+            {
+                id: 6,
+                category: 'praktikum',
+                badge: 'Praktikum Formulasi • Emulsi Semisolid',
+                institution: 'Laboratorium Teknologi Sediaan Farmasi — Universitas Esa Unggul',
+                title: 'Praktikum Formulasi Sediaan Krim',
+                shortDesc: 'Melakukan pemisahan dan peleburan fase minyak serta fase air, emulsifikasi bertahap, hingga pengujian tipe emulsi, pH, viskositas, dan daya sebar.',
+                tags: ['Sediaan Krim', 'Fase Minyak & Air', 'Tipe Emulsi', 'Evaluasi Mutu'],
+                tasks: [
+                    'Menyiapkan alat dan bahan sesuai formula yang telah ditentukan.',
+                    'Menimbang masing-masing bahan sesuai perhitungan formula.',
+                    'Memisahkan bahan menjadi fase minyak dan fase air berdasarkan kelarutannya.',
+                    'Memanaskan fase minyak dan fase air secara terpisah hingga bahan-bahan yang perlu dilebur larut.',
+                    'Mencampurkan fase minyak ke dalam fase air secara bertahap sambil diaduk hingga terbentuk emulsi.',
+                    'Melanjutkan pengadukan hingga terbentuk sediaan krim yang homogen.',
+                    'Menambahkan bahan yang tidak tahan panas setelah suhu campuran menurun, sesuai karakteristik bahan.',
+                    'Melakukan pengadukan hingga diperoleh konsistensi krim yang sesuai.',
+                    'Memasukkan sediaan ke dalam wadah yang bersih dan tertutup.',
+                    'Melakukan evaluasi sediaan meliputi organoleptik, homogenitas, pH, viskositas, daya sebar, dan tipe emulsi.'
+                ],
+                images: [
+                    'assets/krim/1.jpeg',
+                    'assets/krim/2.jpeg',
+                    'assets/krim/3.jpeg'
+                ],
+                svg_configs: [
+                    { label: '1/2 • PELEBURAN FASE MINYAK & FASE AIR', c1: '#065f46', c2: '#0891b2', type: 'compounding' },
+                    { label: '2/2 • HOMOGENISASI & UJI TIPE EMULSI KRIM', c1: '#047857', c2: '#14b8a6', type: 'capsules' }
+                ]
+            },
+            {
+                id: 7,
+                category: 'praktikum',
+                badge: 'Praktikum Formulasi • Sediaan Cair',
+                institution: 'Laboratorium Teknologi Sediaan Farmasi — Universitas Esa Unggul',
+                title: 'Praktikum Formulasi Sediaan Suspensi',
+                shortDesc: 'Membuat sediaan suspensi melalui pembasahan serbuk bahan aktif, pengembangan suspending agent, serta pengujian volume sedimentasi dan redispersi.',
+                tags: ['Sediaan Suspensi', 'Suspending Agent', 'Volume Sedimentasi', 'Redispersi'],
+                tasks: [
+                    'Menyiapkan alat dan bahan sesuai formula yang telah ditentukan.',
+                    'Menimbang masing-masing bahan sesuai perhitungan formula.',
+                    'Menghaluskan bahan aktif hingga diperoleh serbuk dengan ukuran partikel yang sesuai.',
+                    'Membasahi serbuk bahan aktif menggunakan zat pembasah atau sebagian bahan pembawa hingga terbentuk massa yang homogen.',
+                    'Mengembangkan bahan pensuspensi sesuai prosedur penggunaan.',
+                    'Mencampurkan bahan aktif dengan basis suspensi secara bertahap sambil diaduk hingga merata.',
+                    'Menambahkan bahan tambahan lainnya, seperti pemanis, pengawet, dan perasa sesuai formula.',
+                    'Menambahkan sisa bahan pembawa hingga mencapai volume yang ditentukan.',
+                    'Mengaduk kembali hingga diperoleh suspensi yang merata.',
+                    'Memasukkan sediaan ke dalam wadah yang bersih dan tertutup.',
+                    'Melakukan evaluasi sediaan meliputi organoleptik, homogenitas, pH, viskositas, volume sedimentasi, dan kemudahan redispersi.'
+                ],
+                images: [
+                    'assets/suspensi/1.jpeg',
+                    'assets/suspensi/2.jpeg',
+                    'assets/suspensi/3.jpeg'
+                ],
+                svg_configs: [
+                    { label: '1/2 • PEMBASAHAN SERBUK & SUSPENDING AGENT', c1: '#0f766e', c2: '#0d9488', type: 'compounding' },
+                    { label: '2/2 • UJI VOLUME SEDIMENTASI & REDISPERSI', c1: '#115e59', c2: '#10b981', type: 'storage' }
+                ]
+            },
+            {
+                id: 8,
+                category: 'praktikum',
+                badge: 'Praktikum Formulasi • Sediaan Cair',
+                institution: 'Laboratorium Teknologi Sediaan Farmasi — Universitas Esa Unggul',
+                title: 'Praktikum Formulasi Sediaan Emulsi',
+                shortDesc: 'Melaksanakan formulasi sistem dispersi cair-cair menggunakan emulgator, homogenisasi dua fase, serta evaluasi tipe emulsi, viskositas, dan stabilitas fisik.',
+                tags: ['Sediaan Emulsi', 'Emulgator', 'Homogenisasi', 'Stabilitas Fisik'],
+                tasks: [
+                    'Menyiapkan alat dan bahan sesuai formula yang telah ditentukan.',
+                    'Menimbang masing-masing bahan sesuai perhitungan formula.',
+                    'Memisahkan bahan ke dalam fase minyak dan fase air berdasarkan sifat kelarutannya.',
+                    'Melarutkan bahan yang larut dalam minyak pada fase minyak dan bahan yang larut dalam air pada fase air.',
+                    'Memanaskan kedua fase secara terpisah apabila diperlukan, hingga bahan yang perlu dilebur larut sempurna.',
+                    'Mencampurkan kedua fase secara bertahap dengan penambahan fase sesuai metode dan jenis emulsi yang dibuat.',
+                    'Menambahkan emulgator sesuai formula sambil diaduk hingga terbentuk emulsi.',
+                    'Melanjutkan pengadukan atau homogenisasi hingga diperoleh emulsi yang merata.',
+                    'Menambahkan bahan tambahan yang tidak tahan panas setelah suhu sediaan menurun.',
+                    'Memasukkan sediaan ke dalam wadah yang bersih dan tertutup.',
+                    'Melakukan evaluasi sediaan meliputi organoleptik, homogenitas, tipe emulsi, pH, viskositas, dan stabilitas fisik.'
+                ],
+                images: [
+                    'assets/emulsi/1.jpeg',
+                    'assets/emulsi/2.jpeg',
+                    'assets/emulsi/3.jpeg'
+                ],
+                svg_configs: [
+                    { label: '1/2 • EMULSIFIKASI FASE MINYAK & AIR', c1: '#0e7490', c2: '#06b6d4', type: 'compounding' },
+                    { label: '2/2 • EVALUASI TIPE EMULSI & VISKOSITAS', c1: '#064e3b', c2: '#0d9488', type: 'seminar' }
+                ]
+            },
+            {
+                id: 9,
+                category: 'praktikum',
+                badge: 'Praktikum Formulasi • Sediaan Steril',
+                institution: 'Laboratorium Teknologi Sediaan Steril — Universitas Esa Unggul',
+                title: 'Praktikum Formulasi Sediaan Larutan Irigasi',
+                shortDesc: 'Melaksanakan formulasi sediaan steril larutan irigasi volume besar mulai dari pelarutan, penyaringan, pengisian aseptik, sterilisasi akhir, hingga evaluasi mutu.',
+                tags: ['Larutan Irigasi', 'Sediaan Steril', 'Teknik Aseptik', 'Sterilisasi Akhir'],
+                tasks: [
+                    'Menyiapkan alat, bahan, dan wadah yang diperlukan sesuai formula.',
+                    'Melakukan perhitungan dan penimbangan bahan sesuai konsentrasi yang telah ditentukan.',
+                    'Melarutkan bahan aktif ke dalam sebagian pelarut yang sesuai sambil diaduk hingga larut.',
+                    'Melarutkan bahan tambahan secara terpisah apabila diperlukan.',
+                    'Mencampurkan seluruh larutan secara bertahap hingga homogen.',
+                    'Menambahkan pelarut hingga mencapai volume yang ditentukan.',
+                    'Melakukan pemeriksaan awal terhadap kejernihan, warna, dan pH larutan.',
+                    'Melakukan penyaringan menggunakan metode dan media yang sesuai dengan persyaratan sediaan.',
+                    'Melakukan pengisian ke dalam wadah yang sesuai melalui prosedur aseptik.',
+                    'Melakukan sterilisasi menggunakan metode yang telah divalidasi dan sesuai dengan stabilitas bahan, apabila formulanya memerlukan sterilisasi akhir.',
+                    'Melakukan evaluasi mutu sediaan sesuai persyaratan sediaan steril.'
+                ],
+                images: [
+                    'assets/larutan/1.jpeg',
+                    'assets/larutan/2.jpeg',
+                    'assets/larutan/3.jpeg'
+                ],
+                svg_configs: [
+                    { label: '1/2 • FORMULASI & PENYARINGAN LARUTAN IRIGASI', c1: '#065f46', c2: '#06b6d4', type: 'compounding' },
+                    { label: '2/2 • STERILISASI AKHIR & EVALUASI SEDIAAN STERIL', c1: '#0e7490', c2: '#10b981', type: 'capsules' }
+                ]
+            },
+            {
+                id: 10,
+                category: 'praktikum',
+                badge: 'Praktikum Formulasi • Parenteral Steril',
+                institution: 'Laboratorium Teknologi Sediaan Steril — Universitas Esa Unggul',
+                title: 'Praktikum Formulasi Sediaan Injeksi Ampul',
+                shortDesc: 'Membuat sediaan parenteral dosis tunggal dalam ampul meliputi pelarutan, penyaringan, pengisian, penyegelan ampul, sterilisasi, dan uji kebocoran serta sterilitas.',
+                tags: ['Injeksi Ampul', 'Sediaan Parenteral', 'Uji Kebocoran', 'Uji Sterilitas'],
+                tasks: [
+                    'Menyiapkan alat, bahan, dan wadah ampul sesuai formula.',
+                    'Melakukan perhitungan dan penimbangan bahan sesuai konsentrasi yang ditentukan.',
+                    'Melarutkan bahan aktif menggunakan pelarut yang sesuai hingga larut sempurna.',
+                    'Menambahkan bahan tambahan sesuai formula, seperti pengatur pH atau bahan penunjang lainnya.',
+                    'Menambahkan pelarut hingga mencapai volume yang ditentukan.',
+                    'Mengaduk larutan hingga homogen dan memeriksa kejernihan serta pH.',
+                    'Melakukan penyaringan menggunakan media penyaring yang sesuai.',
+                    'Mengisi larutan ke dalam ampul dengan volume yang telah ditentukan.',
+                    'Melakukan penutupan ampul menggunakan metode yang sesuai.',
+                    'Melakukan sterilisasi sesuai metode yang telah divalidasi dan karakteristik formula.',
+                    'Melakukan evaluasi mutu sediaan, meliputi kejernihan, pH, volume terpindahkan, kebocoran, dan sterilitas.'
+                ],
+                images: [
+                    'assets/injeksi/1.jpeg',
+                    'assets/injeksi/2.jpeg',
+                    'assets/injeksi/3.jpeg'
+                ],
+                svg_configs: [
+                    { label: '1/2 • PENGISIAN & PENYEGELAN INJEKSI AMPUL', c1: '#047857', c2: '#0891b2', type: 'capsules' },
+                    { label: '2/2 • UJI KEJERNIHAN, KEBOCORAN & STERILITAS', c1: '#064e3b', c2: '#14b8a6', type: 'compounding' }
+                ]
+            },
+            {
+                id: 11,
+                category: 'praktikum',
+                badge: 'Praktikum Formulasi • Sediaan Nasal',
+                institution: 'Laboratorium Teknologi Sediaan Farmasi — Universitas Esa Unggul',
+                title: 'Praktikum Formulasi Sediaan Tetes Hidung',
+                shortDesc: 'Melakukan formulasi larutan tetes hidung dengan penyesuaian pH dan tonisitas (isotonis), penyaringan, pengisian higienis, serta evaluasi mutu sediaan.',
+                tags: ['Tetes Hidung', 'Penyesuaian Tonisitas', 'Pengatur pH', 'Volume Terpindahkan'],
+                tasks: [
+                    'Menyiapkan alat dan bahan sesuai formula yang telah ditentukan.',
+                    'Melakukan perhitungan dan penimbangan bahan sesuai konsentrasi formula.',
+                    'Melarutkan bahan aktif menggunakan sebagian pelarut yang sesuai hingga larut sempurna.',
+                    'Melarutkan bahan tambahan secara terpisah, seperti pengatur pH, pengisotonis, dan pengawet apabila digunakan.',
+                    'Mencampurkan seluruh bahan secara bertahap sambil diaduk hingga homogen.',
+                    'Menambahkan pelarut hingga mencapai volume yang ditentukan.',
+                    'Melakukan penyesuaian pH dan tonisitas sesuai persyaratan sediaan tetes hidung.',
+                    'Melakukan penyaringan menggunakan media yang sesuai.',
+                    'Mengisi larutan ke dalam botol tetes hidung yang sesuai melalui prosedur yang memenuhi persyaratan kebersihan dan sterilitas.',
+                    'Menutup wadah dan memberikan etiket sesuai ketentuan.',
+                    'Melakukan evaluasi sediaan meliputi organoleptik, kejernihan, pH, volume terpindahkan, dan sterilitas sesuai persyaratan produk.'
+                ],
+                images: [
+                    'assets/tetes_hidung/1.jpeg',
+                    'assets/tetes_hidung/2.jpeg',
+                    'assets/tetes_hidung/3.jpeg'
+                ],
+                svg_configs: [
+                    { label: '1/2 • FORMULASI & PENYESUAIAN ISOTONIS NASAL', c1: '#0f766e', c2: '#06b6d4', type: 'compounding' },
+                    { label: '2/2 • EVALUASI PH, KEJERNIHAN & STERILITAS', c1: '#115e59', c2: '#10b981', type: 'seminar' }
+                ]
+            },
+            {
+                id: 12,
+                category: 'praktikum',
+                badge: 'Praktikum Formulasi • Sediaan Otic',
+                institution: 'Laboratorium Teknologi Sediaan Farmasi — Universitas Esa Unggul',
+                title: 'Praktikum Formulasi Sediaan Salep Telinga',
+                shortDesc: 'Membuat sediaan semisolid untuk penggunaan telinga melalui peleburan basis, pencampuran bahan aktif bertahap, serta pengujian daya sebar dan stabilitas fisik.',
+                tags: ['Salep Telinga', 'Peleburan Basis', 'Homogenitas', 'Stabilitas Fisik'],
+                tasks: [
+                    'Menyiapkan alat dan bahan sesuai formula yang telah ditentukan.',
+                    'Menimbang masing-masing bahan sesuai perhitungan formula.',
+                    'Menghaluskan bahan aktif apabila berbentuk serbuk hingga diperoleh ukuran partikel yang sesuai.',
+                    'Menyiapkan basis salep sesuai karakteristik bahan yang digunakan.',
+                    'Melebur basis salep apabila diperlukan dengan pemanasan yang sesuai.',
+                    'Mencampurkan bahan aktif ke dalam basis secara bertahap menggunakan metode pencampuran yang sesuai.',
+                    'Mengaduk campuran hingga terbentuk sediaan salep yang homogen.',
+                    'Membiarkan sediaan mencapai konsistensi yang sesuai.',
+                    'Memasukkan salep ke dalam wadah yang bersih dan tertutup.',
+                    'Melakukan evaluasi sediaan meliputi organoleptik, homogenitas, konsistensi, daya sebar, dan stabilitas fisik.'
+                ],
+                images: [
+                    'assets/salep_telinga/1.jpeg',
+                    'assets/salep_telinga/2.jpeg',
+                    'assets/salep_telinga/3.jpeg'
+                ],
+                svg_configs: [
+                    { label: '1/2 • PELEBURAN BASIS & PERACIKAN SALEP TELINGA', c1: '#047857', c2: '#14b8a6', type: 'compounding' },
+                    { label: '2/2 • UJI KONSISTENSI, DAYA SEBAR & STABILITAS', c1: '#065f46', c2: '#0d9488', type: 'storage' }
+                ]
+            },
+            {
+                id: 13,
+                category: 'praktikum',
+                badge: 'Praktikum Formulasi • Oftalmik Steril',
+                institution: 'Laboratorium Teknologi Sediaan Steril — Universitas Esa Unggul',
+                title: 'Praktikum Formulasi Sediaan Salep Mata Steril',
+                shortDesc: 'Melaksanakan peracikan aseptik salep mata steril menggunakan basis oftalmik, dispersi serbuk halus merata, serta evaluasi ukuran partikel dan sterilitas.',
+                tags: ['Salep Mata Steril', 'Sediaan Oftalmik', 'Teknik Aseptik', 'Ukuran Partikel'],
+                tasks: [
+                    'Menyiapkan alat, bahan, dan wadah salep mata sesuai formula.',
+                    'Melakukan perhitungan dan penimbangan bahan sesuai konsentrasi yang telah ditentukan.',
+                    'Menyiapkan basis salep mata yang sesuai dan memenuhi persyaratan untuk penggunaan oftalmik.',
+                    'Menghaluskan bahan aktif apabila berbentuk serbuk hingga diperoleh ukuran partikel yang sesuai.',
+                    'Mencampurkan bahan aktif dengan sebagian basis salep secara bertahap hingga terdispersi merata.',
+                    'Menambahkan sisa basis salep sambil diaduk hingga terbentuk massa salep yang homogen.',
+                    'Melakukan proses pembuatan dengan memperhatikan persyaratan sterilitas dan teknik aseptik.',
+                    'Mengisi sediaan ke dalam wadah salep mata steril.',
+                    'Menutup wadah dan memberikan etiket sesuai ketentuan.',
+                    'Melakukan evaluasi sediaan meliputi organoleptik, homogenitas, keseragaman kandungan, ukuran partikel, dan sterilitas sesuai persyaratan sediaan mata.'
+                ],
+                images: [
+                    'assets/salep_mata/1.jpeg'
+                ],
+                svg_configs: [
+                    { label: '1/2 • PERACIKAN ASEPTIK SALEP MATA STERIL', c1: '#0e7490', c2: '#0d9488', type: 'compounding' },
+                    { label: '2/2 • EVALUASI UKURAN PARTIKEL & STERILITAS', c1: '#064e3b', c2: '#06b6d4', type: 'capsules' }
+                ]
+            },
+            {
+                id: 14,
+                category: 'praktikum',
+                badge: 'Praktikum Formulasi • Oftalmik Steril',
+                institution: 'Laboratorium Teknologi Sediaan Steril — Universitas Esa Unggul',
+                title: 'Praktikum Formulasi Sediaan Tetes Mata Steril',
+                shortDesc: 'Membuat larutan tetes mata steril dengan penyesuaian pH dan tonisitas, sterilisasi tervalidasi, pengisian aseptik ke botol tetes, serta uji kejernihan dan sterilitas.',
+                tags: ['Tetes Mata Steril', 'Isotonis Oftalmik', 'Pengisian Aseptik', 'Uji Sterilitas'],
+                tasks: [
+                    'Menyiapkan alat, bahan, dan wadah tetes mata sesuai formula.',
+                    'Melakukan perhitungan dan penimbangan bahan sesuai konsentrasi yang ditentukan.',
+                    'Melarutkan bahan aktif menggunakan pelarut yang sesuai hingga larut sempurna.',
+                    'Melarutkan bahan tambahan, seperti pengatur pH dan pengisotonis, sesuai formula.',
+                    'Mencampurkan seluruh bahan secara bertahap sambil diaduk hingga homogen.',
+                    'Menambahkan pelarut hingga mencapai volume yang ditentukan.',
+                    'Melakukan penyesuaian pH dan tonisitas sesuai persyaratan sediaan mata.',
+                    'Melakukan proses sterilisasi sesuai metode yang digunakan dan karakteristik formula.',
+                    'Mengisi sediaan ke dalam wadah tetes mata secara aseptik.',
+                    'Menutup wadah dan memberikan etiket sesuai ketentuan.',
+                    'Melakukan evaluasi sediaan meliputi organoleptik, kejernihan, pH, volume, dan sterilitas.'
+                ],
+                images: [
+                    'assets/tetes_mata/1.jpeg'
+                ],
+                svg_configs: [
+                    { label: '1/2 • FORMULASI & ISOTONIS TETES MATA STERIL', c1: '#0f766e', c2: '#0891b2', type: 'capsules' },
+                    { label: '2/2 • PENGISIAN ASEPTIK & UJI KEJERNIHAN', c1: '#047857', c2: '#10b981', type: 'seminar' }
+                ]
+            },
+            {
+                id: 15,
+                category: 'praktikum',
+                badge: 'Praktikum Farmakologi • Eksperimental',
+                institution: 'Laboratorium Farmakologi & Toksikologi — Universitas Esa Unggul',
+                title: 'Praktikum Pembedahan dan Pengamatan Organ Mencit',
+                shortDesc: 'Melaksanakan prosedur bedah hewan uji sesuai protokol etik penelitian untuk mengamati karakteristik makroskopis organ dalam (hati, lambung, usus, ginjal, limpa).',
+                tags: ['Farmakologi Eksperimental', 'Protokol Etik Hewan', 'Pengamatan Makroskopis', 'Anatomi Organ'],
+                tasks: [
+                    'Menyiapkan alat bedah, perlengkapan laboratorium, dan mencit sesuai prosedur praktikum.',
+                    'Melakukan penanganan dan anestesi atau eutanasia mencit sesuai protokol etik penelitian.',
+                    'Memposisikan mencit pada meja bedah sesuai prosedur.',
+                    'Melakukan pembedahan pada bagian abdomen secara hati-hati untuk membuka rongga perut.',
+                    'Mengamati organ-organ dalam, seperti hati, lambung, usus, ginjal, limpa, dan organ lainnya.',
+                    'Mengidentifikasi bentuk, warna, ukuran, serta kondisi organ secara makroskopis.',
+                    'Melakukan pengambilan organ apabila diperlukan sesuai tujuan praktikum.',
+                    'Mendokumentasikan hasil pengamatan dan mencatat karakteristik organ yang ditemukan.',
+                    'Membersihkan area kerja dan membuang limbah biologis sesuai prosedur laboratorium.'
+                ],
+                images: [
+                    'assets/mencit/1.jpeg',
+                    'assets/mencit/2.jpeg'
+                ],
+                svg_configs: [
+                    { label: '1/2 • PROSEDUR ETIK & PEMBEDAHAN ABDOMEN', c1: '#115e59', c2: '#0d9488', type: 'workshop' },
+                    { label: '2/2 • IDENTIFIKASI MAKROSKOPIS ORGAN DALAM', c1: '#065f46', c2: '#14b8a6', type: 'seminar' }
+                ]
+            },
+            {
+                id: 16,
+                category: 'riset',
+                badge: 'Penelitian Skripsi • Mikrobiologi Farmasi',
+                institution: 'Tugas Akhir Sarjana Farmasi — Universitas Esa Unggul',
+                title: 'Skripsi: Fermentasi Sari Buah Anggur Menjadi Vinegar & Uji Antibakteri',
+                shortDesc: 'Penelitian fermentasi dua tahap (Saccharomyces cerevisiae & Acetobacter aceti) menghasilkan vinegar sari buah anggur serta pengujian daya hambat terhadap E. coli dan S. aureus.',
+                tags: ['Penelitian Skripsi', 'Fermentasi Vinegar', 'Uji Antibakteri', 'E. coli & S. aureus'],
+                tasks: [
+                    'Persiapan Sampel Buah Anggur: Pemilihan, pencucian, penimbangan, penghalusan, dan penyaringan buah anggur untuk memperoleh sari buah.',
+                    'Persiapan Media dan Inokulum: Pembuatan media PDA, NA, MHA, PDB, dan NB, dilanjutkan dengan peremajaan serta pembuatan inokulum Saccharomyces cerevisiae dan Acetobacter aceti.',
+                    'Fermentasi Alkohol: Fermentasi sari buah anggur menggunakan Saccharomyces cerevisiae selama 10 hari dalam kondisi anaerob.',
+                    'Fermentasi Asam Asetat: Melanjutkan fermentasi menggunakan Acetobacter aceti selama 7 hari dalam kondisi aerob hingga menghasilkan vinegar.',
+                    'Pengujian Karakteristik dan Aktivitas Antibakteri: Melakukan pengukuran pH, skrining fitokimia, serta pengujian aktivitas antibakteri terhadap E. coli dan S. aureus menggunakan metode difusi cakram.',
+                    'Pengamatan dan Analisis Hasil: Mengukur diameter zona hambat yang terbentuk, mencatat hasil pengujian, dan melakukan analisis data.'
+                ],
+                images: [
+                    'assets/skripsi/1.jpeg',
+                    'assets/skripsi/2.jpeg',
+                    'assets/skripsi/3.jpeg',
+                    'assets/skripsi/4.jpeg',
+                    'assets/skripsi/5.jpeg',
+                    'assets/skripsi/6.jpeg',
+                    'assets/skripsi/7.jpeg',
+                    'assets/skripsi/8.jpeg',
+                    'assets/skripsi/9.jpeg',
+                    'assets/skripsi/10.jpeg',
+                    'assets/skripsi/11.jpeg',
+                    'assets/skripsi/12.jpeg'
+                ],
+                svg_configs: [
+                    { label: '1/3 • FERMENTASI S. CEREVISIAE & A. ACETI', c1: '#064e3b', c2: '#0d9488', type: 'compounding' },
+                    { label: '2/3 • UJI DIFUSI CAKRAM E. COLI & S. AUREUS', c1: '#0e7490', c2: '#10b981', type: 'workshop' },
+                    { label: '3/3 • SKRINING FITOKIMIA & ANALISIS ZONA HAMBAT', c1: '#0f766e', c2: '#06b6d4', type: 'seminar' }
+                ]
+            }
+        ];
+
+        const rawCertificates = [
+            {
+                id: 1,
+                category: 'klinis',
+                badge: 'Workshop IAI • Mei 2026',
+                year: '2026',
+                credentialId: 'IAI PC Jakarta Barat • 22–25 Mei 2026',
+                title: 'Workshop Manajemen & Pelayanan Kefarmasian',
+                issuer: 'Ikatan Apoteker Indonesia (IAI) PC Jakarta Barat & Universitas Esa Unggul',
+                description: 'Sertifikat partisipasi sebagai Peserta dalam kegiatan Workshop Manajemen & Pelayanan Kefarmasian yang diselenggarakan oleh Ikatan Apoteker Indonesia (IAI) Pengurus Cabang Jakarta Barat bekerja sama dengan Universitas Esa Unggul pada 22, 23, dan 25 Mei 2026.',
+                highlights: [
+                    'Mendalami tata kelola manajemen perbekalan farmasi dan standar mutu pelayanan kefarmasian terkini.',
+                    'Diselenggarakan oleh IAI PC Jakarta Barat bersama Program Studi Farmasi Universitas Esa Unggul.',
+                    'Memperkuat kesiapan praktik pelayanan obat yang aman, efektif, dan berorientasi pada keselamatan pasien.'
+                ],
+                image: 'assets/sertifikat/1.jpg',
+                svg_config: {
+                    header: 'SERTIFIKAT WORKSHOP IAI',
+                    issuer: 'IAI PC Jakarta Barat • Universitas Esa Unggul',
+                    subtitle: 'Workshop Manajemen & Pelayanan Kefarmasian',
+                    year: '2026',
+                    c1: '#064e3b',
+                    c2: '#0d9488'
+                }
+            },
+            {
+                id: 2,
+                category: 'klinis',
+                badge: 'Panitia Semnas • SKP IAI',
+                year: '2024',
+                credentialId: '99/PSF/SERTIF/FIKES/VII/2024 • SKP IAI: 4730/F.V/REG-KT.03.02/2024',
+                title: 'Panitia Seminar Nasional Farmasi: Preventing Diabetes Early',
+                issuer: 'Program Studi Farmasi FIKES — Universitas Esa Unggul',
+                description: 'Sertifikat sebagai Panitia dalam kegiatan Seminar Nasional Farmasi bertema “Healthy Life Choice: Preventing Diabetes Early” yang diselenggarakan oleh Program Studi Farmasi Universitas Esa Unggul pada 18 Juli 2024 (Terakreditasi SKP IAI).',
+                highlights: [
+                    'Berkontribusi aktif sebagai panitia pelaksana seminar nasional terakreditasi Ikatan Apoteker Indonesia (IAI).',
+                    'Mendalami wawasan klinis mengenai pencegahan dini diabetes melitus dan pemilihan gaya hidup sehat.',
+                    'Mengasah koordinasi tim lintas divisi dan manajemen acara ilmiah kefarmasian.'
+                ],
+                image: 'assets/sertifikat/2.jpeg',
+                svg_config: {
+                    header: 'SERTIFIKAT PANITIA SEMINAR NASIONAL',
+                    issuer: 'Program Studi Farmasi • Universitas Esa Unggul',
+                    subtitle: 'Healthy Life Choice: Preventing Diabetes Early',
+                    year: '2024',
+                    c1: '#0f766e',
+                    c2: '#0891b2'
+                }
+            },
+            {
+                id: 3,
+                category: 'klinis',
+                badge: 'Webinar Farmasi • SKP IAI',
+                year: '2023',
+                credentialId: '45/PSF/SERTIF/FIKES/XI/2023 • SKP IAI: Kep-250/SKP/PD.IAI/DKI.JKT/2226/XI/2023',
+                title: 'Webinar Farmasi: Green Isolate and Extraction',
+                issuer: 'Program Studi Farmasi FIKES — Universitas Esa Unggul',
+                description: 'Sertifikat sebagai Peserta (2 SKP IAI) dalam kegiatan Webinar Farmasi bertopik “Green Isolate and Extraction: Pengembangan Ekstraksi Hijau & Metode Analisis Senyawa Hasil Isolasi Bahan Alam” pada 25 November 2023.',
+                highlights: [
+                    'Mempelajari metode ekstraksi ramah lingkungan (green extraction) untuk bahan alam farmasi.',
+                    'Memahami teknik pemisahan dan analisis senyawa aktif hasil isolasi bahan alam.',
+                    'Terakreditasi SKP Ikatan Apoteker Indonesia (IAI) PD DKI Jakarta.'
+                ],
+                image: 'assets/sertifikat/3.jpg',
+                svg_config: {
+                    header: 'SERTIFIKAT WEBINAR FARMASI',
+                    issuer: 'Program Studi Farmasi • Universitas Esa Unggul',
+                    subtitle: 'Green Isolate and Extraction (2 SKP IAI)',
+                    year: '2023',
+                    c1: '#047857',
+                    c2: '#10b981'
+                }
+            },
+            {
+                id: 4,
+                category: 'klinis',
+                badge: 'Semnas Pharmavaganza • SKP IAI & PAFI',
+                year: '2023',
+                credentialId: '21/PSF/FIKES-SEMNAS/VII/2023 • SKP IAI & PAFI DKI Jakarta',
+                title: 'Seminar Nasional Pharmavaganza 2023: High Cholesterol',
+                issuer: 'Program Studi Farmasi FIKES — Universitas Esa Unggul',
+                description: 'Sertifikat sebagai Peserta dalam Seminar Nasional Dies Natalis Ke-6 Farmasi Universitas Esa Unggul (Pharmavaganza 2023) bertopik “High Cholesterol: Prevention and Treatment” pada 7 Juli 2023 (Terakreditasi SKP IAI & PAFI).',
+                highlights: [
+                    'Mendalami tata laksana terapi farmakologis dan non-farmakologis untuk pencegahan serta pengobatan hiperkolesterolemia.',
+                    'Terakreditasi 2 SKP IAI (Kep-133/SKP/PD.IAI/DKI.JKT/2226/VII/2023) dan 2 SKP PAFI (01.040/SK.SKP/PAFI/PD.DKI/VII/2023).',
+                    'Memperkuat pemahaman farmakoterapi klinis penyakit kardiovaskular dan metabolik.'
+                ],
+                image: 'assets/sertifikat/4.jpg',
+                svg_config: {
+                    header: 'SERTIFIKAT PHARMAVAGANZA 2023',
+                    issuer: 'Program Studi Farmasi • Universitas Esa Unggul',
+                    subtitle: 'High Cholesterol: Prevention and Treatment',
+                    year: '2023',
+                    c1: '#065f46',
+                    c2: '#06b6d4'
+                }
+            },
+            {
+                id: 5,
+                category: 'seminar',
+                badge: 'Webinar Kesehatan • Yapindo',
+                year: '2023',
+                credentialId: 'Yapindo Leap Ahead • Virtual Learning',
+                title: 'Webinar Series ICT Ilmu Kedokteran dan Kesehatan',
+                issuer: 'Yapindo (Leap Ahead)',
+                description: 'E-Sertifikat sebagai Peserta Webinar dalam kegiatan Virtual Learning Series ICT Ilmu Kedokteran dan Kesehatan dengan tema “Platform Pembelajaran dan Pelatihan Digital” melalui Zoom Cloud Meeting.',
+                highlights: [
+                    'Mengikuti pemanfaatan teknologi informasi dan komunikasi (ICT) untuk pembelajaran serta pelatihan tenaga kesehatan.',
+                    'Adaptif terhadap pemanfaatan platform digital dalam pengembangan kompetensi kefarmasian.'
+                ],
+                image: 'assets/sertifikat/5.jpg',
+                svg_config: {
+                    header: 'E-SERTIFIKAT WEBINAR KESEHATAN',
+                    issuer: 'Yapindo — Leap Ahead',
+                    subtitle: 'Series ICT Ilmu Kedokteran dan Kesehatan',
+                    year: '2023',
+                    c1: '#0e7490',
+                    c2: '#14b8a6'
+                }
+            },
+            {
+                id: 6,
+                category: 'umum',
+                badge: 'Kepemimpinan Farmasi • ISMAFARSI',
+                year: '2022',
+                credentialId: 'LK 1 ISMAFARSI • HMJ Farmasi UEU',
+                title: 'Latihan Kepemimpinan 1 ISMAFARSI',
+                issuer: 'HMJ Farmasi Universitas Esa Unggul & ISMAFARSI Jabodelata',
+                description: 'Sertifikat partisipasi sebagai Peserta dalam acara Latihan Kepemimpinan 1 ISMAFARSI bertema “Membentuk Sikap dan Etika Kepemimpinan Mahasiswa Farmasi yang Responsif dan Kompeten” pada 19–20 September 2022.',
+                highlights: [
+                    'Membangun sikap kepemimpinan, etika profesi, dan kepekaan sosial sebagai calon tenaga kefarmasian.',
+                    'Diselenggarakan oleh Himpunan Mahasiswa Jurusan (HMJ) Farmasi Universitas Esa Unggul bersama Koordinator Wilayah ISMAFARSI Jabodelata.'
+                ],
+                image: 'assets/sertifikat/6.jpeg',
+                svg_config: {
+                    header: 'LATIHAN KEPEMIMPINAN 1 ISMAFARSI',
+                    issuer: 'HMJ Farmasi UEU • ISMAFARSI Jabodelata',
+                    subtitle: 'Etika Kepemimpinan Mahasiswa Farmasi',
+                    year: '2022',
+                    c1: '#115e59',
+                    c2: '#0d9488'
+                }
+            },
+            {
+                id: 7,
+                category: 'seminar',
+                badge: 'Seminar Kewirausahaan • 2023',
+                year: '2023',
+                credentialId: 'PAMU UEU • 8 Desember 2023',
+                title: 'Seminar Kewirausahaan: Membangun Ide Bisnis dari Nol',
+                issuer: 'PAMU — Universitas Esa Unggul',
+                description: 'Sertifikat partisipasi dalam Seminar Kewirausahaan bertema “Membangun Ide Bisnis dari Nol” yang diselenggarakan oleh Pusat Aktivitas Mahasiswa dan Umum (PAMU) Universitas Esa Unggul pada 8 Desember 2023.',
+                highlights: [
+                    'Mempelajari perencanaan model bisnis, inovasi produk, dan pengelolaan usaha dari tahap awal.',
+                    'Menunjang wawasan kewirausahaan di bidang pengelolaan apotek maupun produk kesehatan.'
+                ],
+                image: 'assets/sertifikat/7.jpg',
+                svg_config: {
+                    header: 'SERTIFIKAT SEMINAR KEWIRAUSAHAAN',
+                    issuer: 'PAMU • Universitas Esa Unggul',
+                    subtitle: 'Membangun Ide Bisnis dari Nol',
+                    year: '2023',
+                    c1: '#0f766e',
+                    c2: '#10b981'
+                }
+            },
+            {
+                id: 8,
+                category: 'seminar',
+                badge: 'Kuliah Umum • Oktober 2023',
+                year: '2023',
+                credentialId: 'PAMU UEU • 27 Oktober 2023',
+                title: 'Kuliah Umum Kewirausahaan: Wirausaha Unggul',
+                issuer: 'PAMU — Universitas Esa Unggul',
+                description: 'Sertifikat sebagai Peserta pada kegiatan Kuliah Umum Kewirausahaan bertema “Membangun dan Mengembangkan Wirausaha Unggul” yang diselenggarakan di Universitas Esa Unggul pada 27 Oktober 2023.',
+                highlights: [
+                    'Mengembangkan pola pikir inovatif, kemandirian profesional, dan strategi pengembangan usaha.',
+                    'Bagian dari rangkaian kegiatan Dies Natalis Universitas Esa Unggul.'
+                ],
+                image: 'assets/sertifikat/8.jpg',
+                svg_config: {
+                    header: 'SERTIFIKAT KULIAH UMUM',
+                    issuer: 'PAMU • Universitas Esa Unggul',
+                    subtitle: 'Membangun dan Mengembangkan Wirausaha Unggul',
+                    year: '2023',
+                    c1: '#047857',
+                    c2: '#0891b2'
+                }
+            },
+            {
+                id: 9,
+                category: 'umum',
+                badge: 'Pengabdian Masyarakat • 2023',
+                year: '2023',
+                credentialId: 'LDK IKMI UEU KHI • Ramadhan 1444 H',
+                title: 'Kegiatan Sosial Pembagian Takjil Ramadhan 1444 H',
+                issuer: 'LDK IKMI UEU — Kampus Bekasi',
+                description: 'Certificate of Participation sebagai Peserta dalam kegiatan sosial pembagian takjil yang diselenggarakan oleh LDK IKMI Universitas Esa Unggul Kampus Bekasi dalam rangkaian acara Bulan Ramadhan 1444 H / 2023 M.',
+                highlights: [
+                    'Berpartisipasi aktif dalam kegiatan pengabdian dan kepedulian sosial kepada masyarakat sekitar.',
+                    'Melatih kerja sama tim dan komunikasi lapangan dalam kegiatan kemahasiswaan.'
+                ],
+                image: 'assets/sertifikat/9.jpg',
+                svg_config: {
+                    header: 'CERTIFICATE OF PARTICIPATION',
+                    issuer: 'LDK IKMI • Universitas Esa Unggul Bekasi',
+                    subtitle: 'Kegiatan Sosial Ramadhan 1444 H / 2023 M',
+                    year: '2023',
+                    c1: '#065f46',
+                    c2: '#14b8a6'
+                }
+            },
+            {
+                id: 10,
+                category: 'umum',
+                badge: 'Pre-University Program • 2022',
+                year: '2022',
+                credentialId: 'UEU Pre-University TA 2022/2023 • 26 Juli 2022',
+                title: 'Pre-University Program: How to Prepare Yourself in Digital World',
+                issuer: 'Bidang Kemahasiswaan & Alumni — Universitas Esa Unggul',
+                description: 'Sertifikat sebagai Peserta Pre-University Program TA 2022/2023 bertema “How to Prepare Yourself in Digital World” yang diselenggarakan oleh Wakil Rektor Bidang Kemahasiswaan & Alumni Universitas Esa Unggul pada 26 Juli 2022.',
+                highlights: [
+                    'Mempersiapkan kesiapan literasi digital, etika profesional, dan adaptasi teknologi di lingkungan akademik maupun dunia kerja.',
+                    'Pelatihan dibawakan oleh Coach & Trainer Hanif Thamrin, M.A.'
+                ],
+                image: 'assets/sertifikat/10.jpg',
+                svg_config: {
+                    header: 'SERTIFIKAT PRE-UNIVERSITY PROGRAM',
+                    issuer: 'Universitas Esa Unggul • TA 2022/2023',
+                    subtitle: 'How to Prepare Yourself in Digital World',
+                    year: '2022',
+                    c1: '#0e7490',
+                    c2: '#06b6d4'
+                }
+            },
+            {
+                id: 11,
+                category: 'klinis',
+                badge: 'Training Medis • Juni 2024',
+                year: '2024',
+                credentialId: 'Perpustakaan UEU • 7 Juni 2024',
+                title: 'Training Access Medicine McGraw Hill Medical',
+                issuer: 'Perpustakaan Universitas Esa Unggul',
+                description: 'Sertifikat partisipasi sebagai Peserta dalam kegiatan pelatihan “Training Access Medicine McGraw Hill Medical” yang diselenggarakan oleh Perpustakaan Universitas Esa Unggul pada 7 Juni 2024.',
+                highlights: [
+                    'Menguasai penelusuran literatur klinis, referensi obat, dan jurnal medis berbasis bukti (evidence-based medicine) melalui platform McGraw Hill Medical.',
+                    'Mendukung akurasi pencarian informasi obat (PIO) dan referensi farmakoterapi klinis.'
+                ],
+                image: 'assets/sertifikat/11.jpeg',
+                svg_config: {
+                    header: 'SERTIFIKAT TRAINING LITERATUR MEDIS',
+                    issuer: 'Perpustakaan • Universitas Esa Unggul',
+                    subtitle: 'Access Medicine McGraw Hill Medical',
+                    year: '2024',
+                    c1: '#065f46',
+                    c2: '#0d9488'
+                }
+            },
+            {
+                id: 12,
+                category: 'umum',
+                badge: 'Sertifikasi Bahasa • TOEFL PBT',
+                year: '2023',
+                credentialId: 'eli-ueu-20220311167 • Skor 470',
+                title: 'TOEFL PBT Prediction Certificate (Score: 470)',
+                issuer: 'English Language Institute GMU Indonesia & Universitas Esa Unggul',
+                description: 'Sertifikat kelulusan tes TOEFL PBT Prediction yang diselenggarakan oleh English Language Institute GMU Indonesia bekerja sama dengan Universitas Esa Unggul pada 1 Februari 2023 dengan perolehan skor 470.',
+                highlights: [
+                    'Memiliki kemampuan pemahaman literatur ilmiah, jurnal farmasi internasional, dan monografi obat berbahasa Inggris.',
+                    'Terverifikasi resmi dengan nomor seri eli-ueu-20220311167.'
+                ],
+                image: 'assets/sertifikat/12.jpg',
+                svg_config: {
+                    header: 'TOEFL PREDICTION CERTIFICATE',
+                    issuer: 'ELI GMU Indonesia • Universitas Esa Unggul',
+                    subtitle: 'TOEFL PBT Prediction Score: 470',
+                    year: '2023',
+                    c1: '#0e7490',
+                    c2: '#0891b2'
+                }
+            },
+            {
+                id: 13,
+                category: 'umum',
+                badge: 'Pelatihan ESQ • 30 Episode',
+                year: '2023',
+                credentialId: 'Ruang Pelatihan by ESQ • 300 Menit',
+                title: 'E-Certificate Pelatihan ESQ: Inner Power',
+                issuer: 'Ruang Pelatihan by ESQ — Dr. (H.C.) Ary Ginanjar Agustian',
+                description: 'E-Certificate penyelesaian 30 episode program Ruang Pelatihan by ESQ bertema “Inner Power” dengan total durasi pembelajaran 300 menit.',
+                highlights: [
+                    'Membangun kecerdasan emosional, integritas pribadi, dan ketangguhan mental dalam menghadapi tekanan kerja.',
+                    'Menunjang sikap profesional dan pelayanan empatik di lingkungan rumah sakit.'
+                ],
+                image: 'assets/sertifikat/13.jpg',
+                svg_config: {
+                    header: 'E-CERTIFICATE RUANG PELATIHAN ESQ',
+                    issuer: 'ESQ Leadership Center',
+                    subtitle: 'Inner Power (30 Episode • 300 Menit)',
+                    year: '2023',
+                    c1: '#047857',
+                    c2: '#10b981'
+                }
+            },
+            {
+                id: 14,
+                category: 'umum',
+                badge: 'Pelatihan ESQ • 10 Episode',
+                year: '2023',
+                credentialId: 'Ruang Pelatihan by ESQ • 100 Menit',
+                title: 'E-Certificate Pelatihan ESQ: Outstanding Mentality 1',
+                issuer: 'Ruang Pelatihan by ESQ — Dr. (H.C.) Ary Ginanjar Agustian',
+                description: 'E-Certificate penyelesaian 10 episode program Ruang Pelatihan by ESQ bertema “Outstanding Mentality 1” dengan total durasi pembelajaran 100 menit.',
+                highlights: [
+                    'Membentuk mentalitas unggul, proaktif, dan berorientasi pada kualitas hasil kerja.',
+                    'Memperkuat etos kerja disiplin dan tanggung jawab tinggi.'
+                ],
+                image: 'assets/sertifikat/14.jpg',
+                svg_config: {
+                    header: 'E-CERTIFICATE RUANG PELATIHAN ESQ',
+                    issuer: 'ESQ Leadership Center',
+                    subtitle: 'Outstanding Mentality 1 (10 Episode)',
+                    year: '2023',
+                    c1: '#115e59',
+                    c2: '#14b8a6'
+                }
+            },
+            {
+                id: 15,
+                category: 'seminar',
+                badge: 'Career Development • Maret 2023',
+                year: '2023',
+                credentialId: 'UEU Career Webinar • 9 Maret 2023',
+                title: 'Webinar Pengembangan Diri: How to Learn Anything',
+                issuer: 'Universitas Esa Unggul',
+                description: 'Sertifikat sebagai Peserta dalam webinar bertema “How to Learn Anything: Don\'t be Irrelevant” bersama Caecilia Marshela Sutanto, S.Psi (Senior HRBP Manager Kredit Pintar Indonesia) pada 9 Maret 2023.',
+                highlights: [
+                    'Mengasah kemampuan belajar cepat (agile learning) dalam memahami prosedur baru dan perkembangan ilmu kefarmasian.',
+                    'Memahami kesiapan kompetensi yang dibutuhkan oleh rekruter dan HRD profesional.'
+                ],
+                image: 'assets/sertifikat/15.jpg',
+                svg_config: {
+                    header: 'SERTIFIKAT PENGEMBANGAN DIRI',
+                    issuer: 'Universitas Esa Unggul',
+                    subtitle: 'How to Learn Anything: Don\'t be Irrelevant',
+                    year: '2023',
+                    c1: '#0f766e',
+                    c2: '#06b6d4'
+                }
+            },
+            {
+                id: 16,
+                category: 'seminar',
+                badge: 'Networking & Karier • Maret 2023',
+                year: '2023',
+                credentialId: 'UEU Career Webinar • 3 Maret 2023',
+                title: 'Webinar: Networking — Why It Matters and How To Do It Better',
+                issuer: 'Universitas Esa Unggul',
+                description: 'Sertifikat sebagai Peserta dalam webinar bertema “Networking: Why It Matters and How To Do It Better” bersama Trio Danito (MNC Bank Customer Experience Manager) pada 3 Maret 2023.',
+                highlights: [
+                    'Membangun jejaring komunikasi profesional lintas profesi dan berorientasi pada pelayanan prima (customer experience).',
+                    'Mendukung keterampilan koordinasi dengan sesama tenaga kesehatan di lingkungan kerja.'
+                ],
+                image: 'assets/sertifikat/16.jpg',
+                svg_config: {
+                    header: 'SERTIFIKAT WEBINAR PROFESIONAL',
+                    issuer: 'Universitas Esa Unggul',
+                    subtitle: 'Networking: Why It Matters & How To Do It Better',
+                    year: '2023',
+                    c1: '#064e3b',
+                    c2: '#0d9488'
+                }
+            },
+            {
+                id: 17,
+                category: 'seminar',
+                badge: 'Public Speaking • Maret 2023',
+                year: '2023',
+                credentialId: 'UEU Communication Webinar • 1 Maret 2023',
+                title: 'Webinar: How To Speak So That People Want To Listen',
+                issuer: 'Universitas Esa Unggul',
+                description: 'Sertifikat sebagai Peserta dalam webinar bertema “How To Speak So That People Want To Listen” bersama Ahsanul Bisri, S.Ag (Public Speaking Mentor) pada 1 Maret 2023.',
+                highlights: [
+                    'Meningkatkan teknik komunikasi verbal yang jelas, terstruktur, dan persuasif.',
+                    'Sangat relevan untuk penyampaian informasi penggunaan obat (PIO) dan edukasi kepada pasien.'
+                ],
+                image: 'assets/sertifikat/17.jpg',
+                svg_config: {
+                    header: 'SERTIFIKAT PUBLIC SPEAKING',
+                    issuer: 'Universitas Esa Unggul',
+                    subtitle: 'How To Speak So That People Want To Listen',
+                    year: '2023',
+                    c1: '#0e7490',
+                    c2: '#10b981'
+                }
+            },
+            {
+                id: 18,
+                category: 'seminar',
+                badge: 'Seminar Kewirausahaan • Oktober 2023',
+                year: '2023',
+                credentialId: 'LKKPK UEU • 6 Oktober 2023',
+                title: 'Seminar Kewirausahaan: Sukses Berwirausaha Dengan Waralaba',
+                issuer: 'LKKPK — Universitas Esa Unggul',
+                description: 'Sertifikat sebagai Peserta dalam Seminar Kewirausahaan bertema “Sukses Berwirausaha Dengan Waralaba” yang diselenggarakan oleh LKKPK Universitas Esa Unggul pada 6 Oktober 2023.',
+                highlights: [
+                    'Memahami sistem operasional standar dan manajemen bisnis berbasis waralaba (franchise).',
+                    'Menambah wawasan terkait pengelolaan jaringan ritel farmasi atau apotek waralaba.'
+                ],
+                image: 'assets/sertifikat/18.jpg',
+                svg_config: {
+                    header: 'SERTIFIKAT SEMINAR KEWIRAUSAHAAN',
+                    issuer: 'LKKPK • Universitas Esa Unggul',
+                    subtitle: 'Sukses Berwirausaha Dengan Waralaba',
+                    year: '2023',
+                    c1: '#047857',
+                    c2: '#0891b2'
+                }
+            },
+            {
+                id: 19,
+                category: 'umum',
+                badge: 'Literasi Digital Nasional • Kominfo',
+                year: '2021',
+                credentialId: '9570589/6-14461/LITDIG/2021 • 14 Oktober 2021',
+                title: 'Literasi Digital Nasional: Indonesia Makin Cakap Digital',
+                issuer: 'Kementerian Komunikasi dan Informatika RI & Siberkreasi',
+                description: 'Sertifikat partisipasi sebagai Peserta dalam kegiatan Literasi Digital Nasional “Untuk Indonesia #MakinCakapDigital” berdurasi 3 Jam Pelajaran yang diselenggarakan oleh Kemenkominfo RI dan Siberkreasi pada 14 Oktober 2021.',
+                highlights: [
+                    'Menguasai etika digital, keamanan data, dan kecakapan pemanfaatan teknologi informasi secara bertanggung jawab.',
+                    'Mendukung ketelitian dalam pengoperasian sistem informasi manajemen farmasi dan pencatatan digital.'
+                ],
+                image: 'assets/sertifikat/19.jpg',
+                svg_config: {
+                    header: 'SERTIFIKAT LITERASI DIGITAL NASIONAL',
+                    issuer: 'Kemenkominfo RI • Siberkreasi',
+                    subtitle: 'Untuk Indonesia #MakinCakapDigital',
+                    year: '2021',
+                    c1: '#065f46',
+                    c2: '#06b6d4'
+                }
+            },
+            {
+                id: 20,
+                category: 'klinis',
+                badge: 'Panitia Webinar & Workshop • SKP IAI',
+                year: '2023',
+                credentialId: '06/PSF/SERTIF/FIKES/VIII/2023 • SKP IAI: Kep-57/SKP/PD.IAI/DKI.JKT/2226/VII/2023',
+                title: 'Panitia Webinar & Workshop: The Importance Of Communication In Pharmacy Service',
+                issuer: 'Program Studi Farmasi FIKES — Universitas Esa Unggul',
+                description: 'Sertifikat sebagai Panitia dalam kegiatan Webinar dan Workshop bertema “The Importance Of Communication In Pharmacy Service” yang diselenggarakan oleh Program Studi Farmasi Universitas Esa Unggul pada 5 Agustus 2023 (Terakreditasi SKP IAI).',
+                highlights: [
+                    'Berkontribusi aktif sebagai panitia pelaksana kegiatan ilmiah kefarmasian yang terakreditasi Ikatan Apoteker Indonesia (IAI).',
+                    'Mendalami pentingnya komunikasi terapeutik yang efektif dan empatik dalam pelayanan informasi obat (PIO) kepada pasien.',
+                    'Melatih koordinasi tim serta pengelolaan teknis acara webinar dan workshop.'
+                ],
+                image: 'assets/sertifikat/20.jpeg',
+                svg_config: {
+                    header: 'SERTIFIKAT PANITIA WEBINAR & WORKSHOP',
+                    issuer: 'Program Studi Farmasi • Universitas Esa Unggul',
+                    subtitle: 'The Importance Of Communication In Pharmacy Service',
+                    year: '2023',
+                    c1: '#047857',
+                    c2: '#06b6d4'
+                }
+            }
+        ];
 
         function createCertificateSVG(headerTitle, issuerName, subtitle, yearText, color1, color2) {
             const uid = `${yearText}_${headerTitle.replace(/[^a-zA-Z0-9]/g, '')}`;
@@ -1936,6 +2025,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         }));
 
         document.addEventListener('DOMContentLoaded', () => {
+            document.getElementById('current-year').textContent = new Date().getFullYear();
             renderExperiencesGrid('all');
             renderCertificatesGrid('all');
             lucide.createIcons();
@@ -1944,6 +2034,24 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             initModalSwipe();
             initScrollSpy();
         });
+
+        function handleContactSubmit(event) {
+            event.preventDefault();
+            const nama = document.getElementById('nama').value.trim();
+            const instansi = document.getElementById('instansi').value.trim();
+            const pesan = document.getElementById('pesan').value.trim();
+
+            if (!nama || !pesan) return;
+
+            const text = `Halo Selviana Aprilia,\nSaya ${nama}${instansi ? ` dari ${instansi}` : ''}.\n\n${pesan}`;
+            const waUrl = `https://wa.me/628175240424?text=${encodeURIComponent(text)}`;
+
+            document.getElementById('wa-sender-display').textContent = nama;
+            document.getElementById('wa-direct-link').href = waUrl;
+            document.getElementById('wa-success-box').classList.remove('hidden');
+            lucide.createIcons();
+            showToast('Pesan siap diteruskan ke WhatsApp!', 'success');
+        }
 
         function renderExperiencesGrid(filterCategory) {
             const grid = document.getElementById('experiences-grid');
