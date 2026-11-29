@@ -17,7 +17,7 @@
 
 Website **Portofolio Selviana Aprilia** adalah aplikasi web profil profesional berbasis **PHP** yang dirancang untuk menampilkan rekam jejak akademik, keterampilan formulasi sediaan farmasi, pengalaman praktik lapangan, penelitian tugas akhir (skripsi), hingga koleksi sertifikat kompetensi secara visual dan terorganisir.
 
-Seluruh halaman dan galeri dokumentasi dirangkum dalam arsitektur yang ringan (`index.php`) dengan aset visual yang dikelompokkan rapi berdasarkan kategori bidang keahlian.
+Seluruh halaman dan galeri dokumentasi dirangkum dalam arsitektur yang ringan (`index.html`) dengan aset visual yang dikelompokkan rapi berdasarkan kategori bidang keahlian.
 
 ---
 
@@ -46,7 +46,7 @@ Menampilkan dokumentasi hasil pembuatan, pengujian mutu fisik, dan pengemasan be
 
 ```text
 portofolio_Selviana_Aprilia/
-├── 📄 index.php                    # Halaman utama website portofolio (profil, galeri & kontak)
+├── 📄 index.html                   # Halaman utama website portofolio (profil, galeri & kontak)
 └── 📁 assets/                      # Direktori seluruh aset gambar & dokumentasi
     ├── 🖼️ profile-selvi.jpeg       # Foto profil utama
     ├── 📁 emulsi/                  # Dokumentasi sediaan emulsi (3 foto)
@@ -71,20 +71,11 @@ portofolio_Selviana_Aprilia/
 
 ---
 
-## 🚀 4. Cara Menjalankan Website di Komputer Lokal (XAMPP)
-
-Karena menggunakan file utama `index.php`, website ini memerlukan web server lokal dengan dukungan PHP seperti **XAMPP** atau **Laragon**:
-
-1. **Salin Folder Proyek:**
-   Letakkan folder `portofolio_Selviana_Aprilia` ke dalam direktori `htdocs` XAMPP:
-   * **Windows:** `C:\xampp\htdocs\portofolio_Selviana_Aprilia`
-   * **macOS:** `/Applications/XAMPP/htdocs/portofolio_Selviana_Aprilia`
-2. **Jalankan Apache:**
-   Buka **XAMPP Control Panel**, lalu klik **Start** pada modul **Apache** *(tidak memerlukan konfigurasi database MySQL)*.
-3. **Buka di Browser:**
+## 🚀 4. Cara Menjalankan Website 
+1. **Buka di Browser:**
    Akses alamat berikut melalui browser:
    ```text
-   http://localhost/portofolio_Selviana_Aprilia/
+   https://portofolioselvianaaprilia.vercel.app/
    ```
 
 ---
